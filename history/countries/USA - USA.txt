@@ -1,9 +1,9 @@
-﻿capital = 88
+capital = 88
 
 oob = "1860-USA"
 #1862.4 Set
 1862.1.1 = {
-remove_character = USA_james_buchanan
+retire_character = USA_james_buchanan
 recruit_character = USA_abraham_lincoln
 recruit_character = USA_Salmon_P_Chase
 recruit_character = USA_Edward_Bates
@@ -12,7 +12,7 @@ recruit_character = USA_Montgomery_Blair
 recruit_character = USA_gideon_welles
 recruit_character = USA_andrew_johnson
 
-	set_global_flag = 1862_4_BOOKMARKS
+	set_global_flag = acw_1862_4_bookmarks
 	set_country_flag = CIVIL_WAR
 	set_variable = { var = usa.total_electoral_members value = 226 }
 	set_variable = { var = usa.won_electoral_members value = 111 }

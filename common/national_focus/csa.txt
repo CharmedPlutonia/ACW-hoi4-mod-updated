@@ -139,7 +139,7 @@ id = csa_focus
 		if = {
 			limit = {
 			NOT = {
-			has_global_flag = 1862_4_BOOKMARKS
+			has_global_flag = acw_1862_4_bookmarks
 			}
 			}
 				load_oob = 1861-7-21_CSA
@@ -227,7 +227,7 @@ id = csa_focus
 		if = {
 			limit = {
 			NOT = {
-			has_global_flag = 1862_4_BOOKMARKS
+			has_global_flag = acw_1862_4_bookmarks
 			}
 			}
 			load_oob = CSA_PACS
@@ -258,7 +258,7 @@ id = csa_focus
 		if = {
 			limit = {
 			NOT = {
-			has_global_flag = 1862_4_BOOKMARKS
+			has_global_flag = acw_1862_4_bookmarks
 			}
 			}
 			load_oob = CSA_MIL
@@ -295,7 +295,7 @@ id = csa_focus
 		if = {
 			limit = {
 			NOT = {
-			has_global_flag = 1862_4_BOOKMARKS
+			has_global_flag = acw_1862_4_bookmarks
 			}
 			}
 				add_manpower = -10000
@@ -362,7 +362,7 @@ id = csa_focus
 		if = {
 			limit = {
 			NOT = {
-			has_global_flag = 1862_4_BOOKMARKS
+			has_global_flag = acw_1862_4_bookmarks
 			}
 			}
 						61 = {

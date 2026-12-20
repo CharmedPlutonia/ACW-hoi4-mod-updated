@@ -194,7 +194,7 @@ on_actions = {
 					USA = {
 					controls_state = 67
 					NOT = {
-					has_global_flag = 1862_4_BOOKMARKS
+					has_global_flag = acw_1862_4_bookmarks
 					}
 					has_completed_focus = USA_confiscation_act_1861
 					}	

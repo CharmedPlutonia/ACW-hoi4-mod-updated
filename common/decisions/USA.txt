@@ -6,14 +6,14 @@ USA_1864_campaign = {
 		
 		allowed = {
 			original_tag = USA
-			has_country_flag = support_lincoln
+# 			has_country_flag = support_lincoln
 			NOT = {
 			has_decision = count_on_pools
 			}
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 			has_country_flag = support_lincoln
 		NOT = {
 		has_decision = count_on_pools
@@ -63,14 +63,14 @@ USA_1864_campaign = {
 		
 		allowed = {
 			original_tag = USA
-			has_country_flag = support_lincoln
+# 			has_country_flag = support_lincoln
 			NOT = {
 			has_decision = count_on_pools
 			}
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 			has_country_flag = support_lincoln
 		NOT = {
 		has_decision = count_on_pools
@@ -119,14 +119,14 @@ USA_1864_campaign = {
 		
 		allowed = {
 			original_tag = USA
-			has_country_flag = support_lincoln
+# 			has_country_flag = support_lincoln
 			NOT = {
 			has_decision = count_on_pools
 			}
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 			has_country_flag = support_lincoln
 		NOT = {
 		has_decision = count_on_pools
@@ -175,14 +175,14 @@ USA_1864_campaign = {
 		
 		allowed = {
 			original_tag = USA
-			has_country_flag = support_lincoln
+# 			has_country_flag = support_lincoln
 			NOT = {
 			has_decision = count_on_pools
 			}
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 			has_country_flag = support_lincoln
 		NOT = {
 		has_decision = count_on_pools
@@ -233,14 +233,14 @@ USA_1864_campaign = {
 		
 		allowed = {
 			original_tag = USA
-			has_country_flag = support_lincoln
+# 			has_country_flag = support_lincoln
 			NOT = {
 			has_decision = count_on_pools
 			}
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 			has_country_flag = support_lincoln
 		NOT = {
 		has_decision = count_on_pools
@@ -291,14 +291,14 @@ USA_1864_campaign = {
 		
 		allowed = {
 			original_tag = USA
-			has_country_flag = support_lincoln
+# 			has_country_flag = support_lincoln
 			NOT = {
 			has_decision = count_on_pools
 			}
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 			has_country_flag = support_lincoln
 		NOT = {
 		has_decision = count_on_pools
@@ -349,14 +349,14 @@ USA_1864_campaign = {
 		
 		allowed = {
 			original_tag = USA
-			has_country_flag = support_lincoln
+# 			has_country_flag = support_lincoln
 			NOT = {
 			has_decision = count_on_pools
 			}
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 			has_country_flag = support_lincoln
 		NOT = {
 		has_decision = count_on_pools
@@ -407,14 +407,14 @@ USA_1864_campaign = {
 		
 		allowed = {
 			original_tag = USA
-			has_country_flag = support_mcclellan
+# 			has_country_flag = support_mcclellan
 			NOT = {
 			has_decision = count_on_pools
 			}
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 			has_country_flag = support_mcclellan
 		NOT = {
 		has_decision = count_on_pools
@@ -465,14 +465,14 @@ USA_1864_campaign = {
 		
 		allowed = {
 			original_tag = USA
-			has_country_flag = support_mcclellan
+# 			has_country_flag = support_mcclellan
 			NOT = {
 			has_decision = count_on_pools
 			}
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 			has_country_flag = support_mcclellan
 		NOT = {
 		has_decision = count_on_pools
@@ -523,14 +523,14 @@ USA_1864_campaign = {
 		
 		allowed = {
 			original_tag = USA
-			has_country_flag = support_mcclellan
+# 			has_country_flag = support_mcclellan
 			NOT = {
 			has_decision = count_on_pools
 			}
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 			has_country_flag = support_mcclellan
 		NOT = {
 		has_decision = count_on_pools
@@ -581,14 +581,14 @@ USA_1864_campaign = {
 		
 		allowed = {
 			original_tag = USA
-			has_country_flag = support_mcclellan
+# 			has_country_flag = support_mcclellan
 			NOT = {
 			has_decision = count_on_pools
 			}
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 			has_country_flag = support_mcclellan
 		NOT = {
 		has_decision = count_on_pools
@@ -639,14 +639,14 @@ USA_1864_campaign = {
 		
 		allowed = {
 			original_tag = USA
-			has_country_flag = support_lincoln
+# 			has_country_flag = support_lincoln
 			NOT = {
 			has_decision = count_on_pools
 			}
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 			has_country_flag = support_lincoln
 		NOT = {
 		has_decision = count_on_pools
@@ -700,14 +700,14 @@ USA_1864_campaign = {
 		
 		allowed = {
 			original_tag = USA
-			has_country_flag = support_mcclellan
+# 			has_country_flag = support_mcclellan
 			NOT = {
 			has_decision = count_on_pools
 			}
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 	has_country_flag = support_mcclellan
 		NOT = {
 		has_decision = count_on_pools
@@ -757,14 +757,14 @@ USA_1864_campaign = {
 		
 		allowed = {
 			original_tag = USA
-			has_country_flag = support_mcclellan
+# 			has_country_flag = support_mcclellan
 			NOT = {
 			has_decision = count_on_pools
 			}
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 	has_country_flag = support_mcclellan
 		NOT = {
 		has_decision = count_on_pools
@@ -813,14 +813,14 @@ USA_1864_campaign = {
 		
 		allowed = {
 			original_tag = USA
-			has_country_flag = support_mcclellan
+# 			has_country_flag = support_mcclellan
 			NOT = {
 			has_decision = count_on_pools
 			}
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 	has_country_flag = support_mcclellan
 		NOT = {
 		has_decision = count_on_pools
@@ -870,14 +870,14 @@ USA_1864_campaign = {
 		
 		allowed = {
 			original_tag = USA
-			has_country_flag = support_mcclellan
+# 			has_country_flag = support_mcclellan
 			NOT = {
 			has_decision = count_on_pools
 			}
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 	has_country_flag = support_mcclellan
 		NOT = {
 		has_decision = count_on_pools
@@ -926,8 +926,8 @@ USA_1864_campaign = {
 		allowed = {
 			original_tag = USA
 			OR ={
-			has_country_flag = support_lincoln
-			has_country_flag = support_mcclellan
+# 			has_country_flag = support_lincoln
+# 			has_country_flag = support_mcclellan
 			}
 			NOT = {
 			has_decision = count_on_pools
@@ -935,7 +935,7 @@ USA_1864_campaign = {
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 		OR ={
 			has_country_flag = support_lincoln
 			has_country_flag = support_mcclellan
@@ -995,8 +995,8 @@ campaign_of_enemy = {
 		allowed = {
 			original_tag = USA
 			OR ={
-			has_country_flag = support_lincoln
-			has_country_flag = support_mcclellan
+# 			has_country_flag = support_lincoln
+# 			has_country_flag = support_mcclellan
 			}
 			NOT = {
 			has_decision = count_on_pools
@@ -1006,7 +1006,7 @@ campaign_of_enemy = {
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 		OR ={
 			has_country_flag = support_lincoln
 			has_country_flag = support_mcclellan
@@ -1025,7 +1025,7 @@ campaign_of_enemy = {
 	fixed_random_seed = no
 	
 	 activation = { 
-	 has_country_flag = 1864_campaign_start
+	 has_country_flag = acw_1864_campaign_start
    } 
 	
 	days_mission_timeout = 40
@@ -1300,7 +1300,7 @@ campaign_on_new_england = {
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 	or = {
 	has_country_flag = support_lincoln
 	has_country_flag = support_mcclellan
@@ -1310,7 +1310,7 @@ campaign_on_new_england = {
 	}
 	}
 	available = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 	or = {
 	has_country_flag = support_lincoln
 	has_country_flag = support_mcclellan
@@ -1497,7 +1497,7 @@ campaign_on_east_coast = {
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 	or = {
 	has_country_flag = support_lincoln
 	has_country_flag = support_mcclellan
@@ -1507,7 +1507,7 @@ campaign_on_east_coast = {
 	}
 	}
 	available = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 	or = {
 	has_country_flag = support_lincoln
 	has_country_flag = support_mcclellan
@@ -1660,7 +1660,7 @@ campaign_on_east_coast = {
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 	or = {
 	has_country_flag = support_lincoln
 	has_country_flag = support_mcclellan
@@ -1670,7 +1670,7 @@ campaign_on_east_coast = {
 	}
 	}
 	available = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 	or = {
 	has_country_flag = support_lincoln
 	has_country_flag = support_mcclellan
@@ -1823,7 +1823,7 @@ campaign_on_east_coast = {
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 	or = {
 	has_country_flag = support_lincoln
 	has_country_flag = support_mcclellan
@@ -1833,7 +1833,7 @@ campaign_on_east_coast = {
 	}
 	}
 	available = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 	or = {
 	has_country_flag = support_lincoln
 	has_country_flag = support_mcclellan
@@ -1986,7 +1986,7 @@ campaign_on_east_coast = {
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 	or = {
 	has_country_flag = support_lincoln
 	has_country_flag = support_mcclellan
@@ -1996,7 +1996,7 @@ campaign_on_east_coast = {
 	}
 	}
 	available = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 	or = {
 	has_country_flag = support_lincoln
 	has_country_flag = support_mcclellan
@@ -2171,7 +2171,7 @@ campaign_on_east_coast = {
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 		or = {
 	has_country_flag = support_lincoln
 	has_country_flag = support_mcclellan
@@ -2181,7 +2181,7 @@ campaign_on_east_coast = {
 	}
 	}
 	available = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 	or = {
 	has_country_flag = support_lincoln
 	has_country_flag = support_mcclellan
@@ -2357,8 +2357,8 @@ USA_1864_campaigning = {
 	allowed = {
 			original_tag = USA
 			OR ={
-			has_country_flag = support_lincoln
-			has_country_flag = support_mcclellan
+# 			has_country_flag = support_lincoln
+# 			has_country_flag = support_mcclellan
 			}
 			NOT = {
 		has_decision = USA_38th_congress
@@ -2367,7 +2367,7 @@ USA_1864_campaigning = {
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 		OR ={
 			has_country_flag = support_lincoln
 			has_country_flag = support_mcclellan
@@ -2385,7 +2385,7 @@ USA_1864_campaigning = {
 	is_good = yes
 	
 	 activation = { 
-	 has_country_flag = 1864_campaign_start
+	 has_country_flag = acw_1864_campaign_start
 	 controls_state = 27
 	 controls_state = 45
 	 controls_state = 71
@@ -2600,8 +2600,8 @@ USA_1864_campaigning = {
 	allowed = {
 			original_tag = USA
 			OR ={
-			has_country_flag = support_lincoln
-			has_country_flag = support_mcclellan
+# 			has_country_flag = support_lincoln
+# 			has_country_flag = support_mcclellan
 			}
 			NOT = {
 		has_decision = USA_38th_congress
@@ -2610,7 +2610,7 @@ USA_1864_campaigning = {
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 		OR ={
 			has_country_flag = support_lincoln
 			has_country_flag = support_mcclellan
@@ -2628,7 +2628,7 @@ USA_1864_campaigning = {
 	is_good = yes
 	
 	 activation = { 
-	 has_country_flag = 1864_campaign_start
+	 has_country_flag = acw_1864_campaign_start
 	 controls_state = 37
 	 controls_state = 48
 	 controls_state = 50
@@ -2750,8 +2750,8 @@ USA_1864_campaigning = {
 	allowed = {
 			original_tag = USA
 			OR ={
-			has_country_flag = support_lincoln
-			has_country_flag = support_mcclellan
+# 			has_country_flag = support_lincoln
+# 			has_country_flag = support_mcclellan
 			}
 			NOT = {
 		has_decision = USA_38th_congress
@@ -2760,7 +2760,7 @@ USA_1864_campaigning = {
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 		OR ={
 			has_country_flag = support_lincoln
 			has_country_flag = support_mcclellan
@@ -2778,7 +2778,7 @@ USA_1864_campaigning = {
 	is_good = yes
 	
 	 activation = { 
-	 has_country_flag = 1864_campaign_start
+	 has_country_flag = acw_1864_campaign_start
 	 controls_state = 37
 	 controls_state = 48
 	 controls_state = 50
@@ -2900,8 +2900,8 @@ USA_1864_campaigning = {
 	allowed = {
 			original_tag = USA
 			OR ={
-			has_country_flag = support_lincoln
-			has_country_flag = support_mcclellan
+# 			has_country_flag = support_lincoln
+# 			has_country_flag = support_mcclellan
 			}
 			NOT = {
 		has_decision = USA_38th_congress
@@ -2910,7 +2910,7 @@ USA_1864_campaigning = {
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 		OR ={
 			has_country_flag = support_lincoln
 			has_country_flag = support_mcclellan
@@ -2928,7 +2928,7 @@ USA_1864_campaigning = {
 	is_good = yes
 	
 	 activation = { 
-	 has_country_flag = 1864_campaign_start
+	 has_country_flag = acw_1864_campaign_start
 	 controls_state = 54
 	 controls_state = 59
 	 controls_state = 41
@@ -3054,8 +3054,8 @@ USA_1864_campaigning = {
 	allowed = {
 			original_tag = USA
 			OR ={
-			has_country_flag = support_lincoln
-			has_country_flag = support_mcclellan
+# 			has_country_flag = support_lincoln
+# 			has_country_flag = support_mcclellan
 			}
 			NOT = {
 		has_decision = USA_38th_congress
@@ -3064,7 +3064,7 @@ USA_1864_campaigning = {
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 		OR ={
 			has_country_flag = support_lincoln
 			has_country_flag = support_mcclellan
@@ -3082,7 +3082,7 @@ USA_1864_campaigning = {
 	is_good = yes
 	
 	 activation = { 
-	 has_country_flag = 1864_campaign_start
+	 has_country_flag = acw_1864_campaign_start
 	 controls_state = 58
 	 controls_state = 69
 	 controls_state = 67
@@ -3270,8 +3270,8 @@ USA_1864_campaigning = {
 	allowed = {
 			original_tag = USA
 			OR ={
-			has_country_flag = support_lincoln
-			has_country_flag = support_mcclellan
+# 			has_country_flag = support_lincoln
+# 			has_country_flag = support_mcclellan
 			}
 			NOT = {
 		has_decision = USA_38th_congress
@@ -3280,7 +3280,7 @@ USA_1864_campaigning = {
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 		OR ={
 			has_country_flag = support_lincoln
 			has_country_flag = support_mcclellan
@@ -3298,7 +3298,7 @@ USA_1864_campaigning = {
 	is_good = yes
 	
 	 activation = { 
-	 has_country_flag = 1864_campaign_start
+	 has_country_flag = acw_1864_campaign_start
 	 controls_state = 55
 	 controls_state = 51
 	 controls_state = 53
@@ -3482,8 +3482,8 @@ USA_1864_campaigning = {
 	allowed = {
 			original_tag = USA
 			OR ={
-			has_country_flag = support_lincoln
-			has_country_flag = support_mcclellan
+# 			has_country_flag = support_lincoln
+# 			has_country_flag = support_mcclellan
 			}
 			NOT = {
 		has_decision = USA_38th_congress
@@ -3492,7 +3492,7 @@ USA_1864_campaigning = {
 		}
 	
 	visible = {
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 		OR ={
 			has_country_flag = support_lincoln
 			has_country_flag = support_mcclellan
@@ -3511,7 +3511,7 @@ USA_1864_campaigning = {
 	
 	 activation = { 
 	 controls_state = 58
-	 has_country_flag = 1864_campaign_start
+	 has_country_flag = acw_1864_campaign_start
 	 has_country_flag = border_count
 	 has_country_flag = east_coast_count
 	 has_country_flag = new_england_count

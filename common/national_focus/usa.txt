@@ -31,7 +31,7 @@ id = usa_focus
 			if = {
 			limit = {
 			NOT = {
-			has_global_flag = 1862_4_BOOKMARKS
+			has_global_flag = acw_1862_4_bookmarks
 			}
 			}
 			load_oob = USN_1860
@@ -132,7 +132,7 @@ id = usa_focus
 			if = {
 			limit = {
 			NOT = {
-			has_global_flag = 1862_4_BOOKMARKS
+			has_global_flag = acw_1862_4_bookmarks
 			}
 			}
 			news_event = {
@@ -242,7 +242,7 @@ id = usa_focus
 		if = {
 		limit = {
 		NOT = {
-			has_global_flag = 1862_4_BOOKMARKS
+			has_global_flag = acw_1862_4_bookmarks
 			}
 		}
 				country_event = {
@@ -338,7 +338,7 @@ id = usa_focus
 		if = {
 		limit = {
 			NOT = {
-			has_global_flag = 1862_4_BOOKMARKS
+			has_global_flag = acw_1862_4_bookmarks
 			}
 		}
 		country_event = {
@@ -1882,8 +1882,8 @@ id = usa_focus
 			OR={controls_state = 58 controls_state = 37}
 			date > 1865.1.21
 			has_idea = border_slavery
-			has_country_flag = 13th_senate_voted
-			has_country_flag = 13th_house_voted
+			has_country_flag = acw_13th_senate_voted
+			has_country_flag = acw_13th_house_voted
 			has_country_flag = events_trigger
 		}
 		completion_reward = {

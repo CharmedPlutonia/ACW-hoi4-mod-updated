@@ -838,10 +838,8 @@ ENG_naval_light_cruiser = {
 				fixed_ship_fire_control_system_slot = ship_fire_control_system
 				fixed_ship_radar_slot = ship_radar
 				fixed_ship_engine_slot = cruiser_ship_engine
-				fixed_ship_secondaries_slot = dp_ship_secondaries
 				fixed_ship_armor_slot > empty
 				front_1_custom_slot = ship_anti_air
-				mid_1_custom_slot = dp_ship_secondaries
 				mid_2_custom_slot > ship_light_medium_battery_3
 				rear_1_custom_slot = ship_anti_air
 				rear_2_custom_slot = ship_anti_air
@@ -850,7 +848,6 @@ ENG_naval_light_cruiser = {
 		
 		allowed_modules = {
 			ship_anti_air
-			dp_ship_secondaries
 			ship_torpedo
 			ship_depth_charge
 			ship_fire_control_system
@@ -915,7 +912,6 @@ ENG_naval_light_AA_cruiser = {
 				fixed_ship_radar_slot = ship_radar
 				fixed_ship_engine_slot = cruiser_ship_engine
 				fixed_ship_armor_slot = ship_armor_cruiser_1
-				fixed_ship_secondaries_slot = dp_ship_secondaries
 				front_1_custom_slot = ship_anti_air
 				mid_1_custom_slot = ship_anti_air
 				mid_2_custom_slot = dp_light_battery
@@ -1163,7 +1159,6 @@ ENG_naval_cruiser_heavy = {
 				fixed_ship_radar_slot = ship_radar
 				fixed_ship_engine_slot > cruiser_ship_engine_1
 				fixed_ship_armor_slot > ship_armor_cruiser_2
-				fixed_ship_secondaries_slot = dp_ship_secondaries
 				front_1_custom_slot = ship_anti_air
 				mid_1_custom_slot = ship_anti_air
 				mid_2_custom_slot = ship_airplane_launcher

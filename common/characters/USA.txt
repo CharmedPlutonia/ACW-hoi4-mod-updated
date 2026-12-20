@@ -174,9 +174,9 @@ USA_james_buchanan={
 			army={
 				small="gfx/interface/ideas/GBMC.dds"
 			}
-			ai_will_do = {
-					factor = 1.000
-				}
+		}
+		ai_will_do = {
+			factor = 1.000
 		}
 		advisor={
 			cost = 150
@@ -526,7 +526,6 @@ USA_james_buchanan={
 	}
 	USA_Winfield_S_Hancock = {
 		name=USA_Winfield_S_Hancock
-		desc = "Hancock_desc"
 		portraits={
 			army={
 				large="gfx/leaders/USA/WinfieldSHancock.dds"
@@ -537,6 +536,7 @@ USA_james_buchanan={
 		}
 		advisor={
 			cost = 150
+			desc = "Hancock_desc"
 			
 			slot = high_command
 			idea_token = Winfield_S_Hancock
@@ -746,7 +746,7 @@ USA_james_buchanan={
 					TAG  = USA
 					OR = {
 					has_character = abraham_lincoln
-					has_global_flag = 1862_4_BOOKMARKS
+					has_global_flag = acw_1862_4_bookmarks
 					}
 					has_country_leader = {
 						ruling_only = yes
@@ -757,7 +757,7 @@ USA_james_buchanan={
 				TAG  = USA
 					OR = {
 					has_character = abraham_lincoln
-					has_global_flag = 1862_4_BOOKMARKS
+					has_global_flag = acw_1862_4_bookmarks
 					}
 				}
 				traits  = {
@@ -780,7 +780,7 @@ USA_james_buchanan={
 					TAG  = USA
 					OR = {
 					has_character = abraham_lincoln
-					has_global_flag = 1862_4_BOOKMARKS
+					has_global_flag = acw_1862_4_bookmarks
 					}
 					has_country_leader = {
 						ruling_only = yes
@@ -791,7 +791,7 @@ USA_james_buchanan={
 				TAG  = USA
 				OR = {
 					has_character = abraham_lincoln
-					has_global_flag = 1862_4_BOOKMARKS
+					has_global_flag = acw_1862_4_bookmarks
 					}
 				}
 				traits  = {
@@ -814,7 +814,7 @@ USA_james_buchanan={
 					TAG  = USA
 					OR = {
 					has_character = abraham_lincoln
-					has_global_flag = 1862_4_BOOKMARKS
+					has_global_flag = acw_1862_4_bookmarks
 					}
 					has_country_leader = {
 						ruling_only = yes
@@ -825,7 +825,7 @@ USA_james_buchanan={
 				TAG  = USA
 					OR = {
 					has_character = abraham_lincoln
-					has_global_flag = 1862_4_BOOKMARKS
+					has_global_flag = acw_1862_4_bookmarks
 					}
 				}
 				traits  = {
@@ -848,7 +848,7 @@ USA_james_buchanan={
 					TAG  = USA
 					OR = {
 					has_character = abraham_lincoln
-					has_global_flag = 1862_4_BOOKMARKS
+					has_global_flag = acw_1862_4_bookmarks
 					}
 					has_country_leader = {
 						ruling_only = yes
@@ -859,7 +859,7 @@ USA_james_buchanan={
 				TAG  = USA
 					OR = {
 					has_character = abraham_lincoln
-					has_global_flag = 1862_4_BOOKMARKS
+					has_global_flag = acw_1862_4_bookmarks
 					}
 				}
 				traits  = {
@@ -882,7 +882,7 @@ USA_james_buchanan={
 					TAG  = USA
 					OR = {
 					has_character = abraham_lincoln
-					has_global_flag = 1862_4_BOOKMARKS
+					has_global_flag = acw_1862_4_bookmarks
 					}
 					has_country_leader = {
 						ruling_only = yes
@@ -893,7 +893,7 @@ USA_james_buchanan={
 				TAG  = USA
 					OR = {
 					has_character = abraham_lincoln
-					has_global_flag = 1862_4_BOOKMARKS
+					has_global_flag = acw_1862_4_bookmarks
 					}
 				}
 				traits  = {
@@ -916,7 +916,7 @@ USA_james_buchanan={
 					TAG  = USA
 					OR = {
 					has_character = abraham_lincoln
-					has_global_flag = 1862_4_BOOKMARKS
+					has_global_flag = acw_1862_4_bookmarks
 					}
 					has_country_leader = {
 						ruling_only = yes
@@ -927,7 +927,7 @@ USA_james_buchanan={
 				TAG  = USA
 					OR = {
 					has_character = abraham_lincoln
-					has_global_flag = 1862_4_BOOKMARKS
+					has_global_flag = acw_1862_4_bookmarks
 					}
 				}
 				traits  = {

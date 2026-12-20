@@ -1017,7 +1017,7 @@ USA_congress = {
 		}
 		remove_effect = {
 		add_political_power = 150
-		set_country_flag = 13th_senate_voted
+		set_country_flag = acw_13th_senate_voted
 		}	
 	}
 	USA_end_of_us_slavery_house_vote_congress = {
@@ -1046,7 +1046,7 @@ USA_congress = {
 		}
 		remove_effect = {
 		add_political_power = 150
-		set_country_flag = 13th_house_voted
+		set_country_flag = acw_13th_house_voted
 		}	
 	}
 	USA_homestead_act_1862_congress = {

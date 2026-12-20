@@ -1,4 +1,4 @@
-﻿units = {
+units = {
 #ONLY NORFOLK NAVAL BASE FLEETS
 fleet = {
 	name = "USS NORFOLK Fleet"			

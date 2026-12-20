@@ -996,8 +996,8 @@ maryland_secession = {
 	NOT = {
 	OR = {
 		CSA_delaware_check_low = yes
-		CSA_delaware_check_medium = YES
-		CSA_delaware_check_large = YES
+		CSA_delaware_check_medium = yes
+		CSA_delaware_check_large = yes
 		}
 	}
 }
@@ -1070,8 +1070,8 @@ maryland_secession = {
 	NOT = {
 	OR = {
 		CSA_kentucky_check_low = yes
-		CSA_kentucky_check_medium = YES
-		CSA_kentucky_check_large = YES
+		CSA_kentucky_check_medium = yes
+		CSA_kentucky_check_large = yes
 		}
 	}
 }
@@ -1144,8 +1144,8 @@ maryland_secession = {
 	NOT = {
 	OR = {
 		CSA_missouri_check_low = yes
-		CSA_missouri_check_medium = YES
-		CSA_missouri_check_large = YES
+		CSA_missouri_check_medium = yes
+		CSA_missouri_check_large = yes
 		}
 	}
 }
@@ -1218,8 +1218,8 @@ maryland_secession = {
 	NOT = {
 	OR = {
 		CSA_wva_check_low = yes
-		CSA_wva_check_medium = YES
-		CSA_wva_check_large = YES
+		CSA_wva_check_medium = yes
+		CSA_wva_check_large = yes
 		}
 	}
 }

@@ -292,7 +292,7 @@ news_event = {
 	has_country_flag = CIVIL_WAR
 	NOT = {
 	has_country_flag = battle_of_philipi
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
 	}
 	
@@ -503,7 +503,7 @@ news_event = {
 	has_country_flag = CIVIL_WAR
 	NOT = {
 	has_country_flag = battle_of_nashville_1862
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
 	}
 	
@@ -667,7 +667,7 @@ news_event = {
 	has_country_flag = CIVIL_WAR
 	NOT = {
 	has_country_flag = battle_of_wilson_creek
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
 	}
 	USA = {

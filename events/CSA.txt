@@ -27,7 +27,7 @@ country_event = {
 	}
 	}
 	NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  option = {
@@ -153,7 +153,7 @@ country_event = {
 	}
 	country_exists = CSA
 	NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  option = {
@@ -189,7 +189,7 @@ country_event = {
 	}
 	country_exists = CSA
 	NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  option = {
@@ -221,7 +221,7 @@ country_event = {
 	has_completed_focus = CSA_civil_war
 	}
 	NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  option = {
@@ -307,7 +307,7 @@ country_event = {
  }
  date > 1861.8.24
  NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  
@@ -411,7 +411,7 @@ country_event = {
  controls_state = 56
  }
  NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  
@@ -437,7 +437,7 @@ country_event = {
  controls_state = 64
  }
  NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  
@@ -468,7 +468,7 @@ country_event = {
  controls_state = 56
  }
  NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  
@@ -499,7 +499,7 @@ country_event = {
  controls_state = 66
  }
  NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  
@@ -530,7 +530,7 @@ country_event = {
  controls_state = 65
  }
  NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  

@@ -20,7 +20,7 @@ country_event = {
 	}
 	date > 1861.5.11
 	NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
 	}
 	option = {
@@ -94,7 +94,7 @@ country_event = {
 	has_completed_focus = USA_cabinet_meeting
 	date > 1860.12.1
 	NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
 	}
 	option = {
@@ -118,7 +118,7 @@ country_event = {
 	date > 1860.12.13
 	has_completed_focus = USA_buchanan_administration
 	NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
 	}
 	option = {
@@ -141,7 +141,7 @@ country_event = {
 	date > 1860.11.20
 	has_completed_focus = USA_buchanan_administration
 	NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
 	}
 	option = {
@@ -270,7 +270,7 @@ country_event = {
 	controls_state = 82
 	has_country_flag = Lincoln_elect
 	NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  
@@ -318,7 +318,7 @@ country_event = {
 	controls_state = 62
 	has_country_flag = Lincoln_elect
 	NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  
@@ -394,7 +394,7 @@ country_event = {
 	controls_state = 34
 	has_country_flag = Lincoln_elect
 	NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  
@@ -426,7 +426,7 @@ country_event = {
 	controls_state = 23
 	has_country_flag = Lincoln_elect
 	NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  
@@ -458,7 +458,7 @@ country_event = {
 	controls_state = 36
 	has_country_flag = Lincoln_elect
 	NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  
@@ -489,7 +489,7 @@ country_event = {
 	controls_state = 39
 	has_country_flag = Lincoln_elect
 	NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  
@@ -520,7 +520,7 @@ country_event = {
 	controls_state = 24
 	has_country_flag = Lincoln_elect
 	NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  
@@ -551,7 +551,7 @@ country_event = {
 	controls_state = 38
 	has_country_flag = Lincoln_elect
 	NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  
@@ -583,7 +583,7 @@ country_event = {
 	}
 	has_country_flag = Lincoln_elect
 	NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  
@@ -656,7 +656,7 @@ country_event = {
   controls_state = 82
 	has_country_flag = Lincoln_elect
 	NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
 	}
 	
@@ -675,7 +675,7 @@ country_event = {
 	load_oob = fort_sumter_attack
 	}
 		start_border_war = {
-    change_state_after_war = YES
+    change_state_after_war = yes
     attacker = {
         state = 62
         num_provinces = 1
@@ -724,7 +724,7 @@ country_event = {
 	has_character = USA_james_buchanan
 	has_country_flag = Lincoln_elect
 	NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  
@@ -758,7 +758,7 @@ country_event = {
 	tag = USA
 	has_character = USA_james_buchanan
 	NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  
@@ -803,7 +803,7 @@ country_event = {
 	}
 	}
 	NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
 	}
  
@@ -859,9 +859,6 @@ country_event = {
  option = {
 	name = usa.998.b
 	ai_chance = { factor = 0 }
-	ai_will_do = {
-  factor = 0
-  }
 	custom_effect_tooltip = USA_GO_CSA_2
 		CSA ={
 	add_threat = 10
@@ -1049,7 +1046,7 @@ country_event = {
 		USA = {
 		has_character = USA_abraham_lincoln
 		 NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
 		}
 		controls_state = 64
@@ -1077,15 +1074,10 @@ country_event = {
 	add_state_claim = 64
 	add_state_core = 60
 		country_event = {
-    id = usa.12
-    days = 5		country_event = {
-    id = usa.12
-    days = 5
-    random = 22
-    random_days = 5
-		}
-    random = 22
-    random_days = 5
+			id = usa.12
+			days = 5
+			random = 22
+			random_days = 5
 		}
 		country_event = {
     id = usa.17
@@ -1146,7 +1138,7 @@ country_event = {
 		controls_state = 56
 		has_country_flag = CIVIL_WAR
 		NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
 	}
 	
@@ -1185,7 +1177,7 @@ country_event = {
 		controls_state = 65
 		has_country_flag = CIVIL_WAR
 		NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
 	}
 		
@@ -1253,7 +1245,7 @@ country_event = {
 		controls_state = 66
 		has_country_flag = CIVIL_WAR
 		NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
 	}
 
@@ -1346,7 +1338,7 @@ country_event = {
  }
  date > 1861.6.20
  NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  
@@ -1410,7 +1402,7 @@ country_event = {
 		date > 1861.5.1
 		country_exists = CSA
 		NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
 	}
 
@@ -1465,7 +1457,7 @@ country_event = {
  country_exists = CSA
  date > 1861.4.9
  NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
 
@@ -1511,7 +1503,7 @@ country_event = {
  }
  date > 1861.5.3
  NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  
@@ -1548,7 +1540,7 @@ country_event = {
  }
  TAG = USA
  NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  
@@ -1603,7 +1595,7 @@ country_event = {
  date > 1861.6.10
  has_country_flag = CIVIL_WAR
  NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  
@@ -1625,7 +1617,7 @@ country_event = {
  date > 1861.6.19
  has_country_flag = CIVIL_WAR
  NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
  }
  
@@ -1713,7 +1705,7 @@ country_event = {
 date > 1861.4.1
  country_exists = CSA
  NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
 	}
 
@@ -1761,8 +1753,8 @@ country_event = {
 	set_character_flag = 2nd_Presidency
 	}
 	add_country_leader_trait = second_term
-	set_country_flag = 1864_election_ends
-	clr_country_flag = 1864_campaign_start
+	set_country_flag = acw_1864_election_ends
+	clr_country_flag = acw_1864_campaign_start
 	set_country_flag = REP_Wins_1864
 	retire_character = USA_GEORGE_McClellan
  }
@@ -1781,9 +1773,9 @@ country_event = {
 	name = usa.18641.a
 	set_party_name = { ideology = democratic long_name = USA_democratic_party name = USA_democratic_party }
 	add_political_power = 150
-	set_country_flag = 1864_election_ends
+	set_country_flag = acw_1864_election_ends
 	set_country_flag = Democrat_Wins_1864_2
-	clr_country_flag = 1864_campaign_start
+	clr_country_flag = acw_1864_campaign_start
  }
 }
 country_event = {
@@ -1802,7 +1794,7 @@ country_event = {
 	USA_congress_small_opposition = yes
 	USA_congress_medium_opposition = yes
 	USA_congress_large_opposition =  yes
-	clr_country_flag = 1864_campaign_start
+	clr_country_flag = acw_1864_campaign_start
  }
 }
 country_event = {
@@ -1901,7 +1893,7 @@ country_event = {
 	set_variable = { var = usa.sponsor_numbers value = 0 }
 	set_variable = { var = usa.supporters_numbers value = 0 }
 	set_country_flag = support_lincoln
-	set_country_flag = 1864_campaign_start
+	set_country_flag = acw_1864_campaign_start
 	unlock_decision_category_tooltip = USA_1864_campaign
 	 #TotalMembers of electoral college
 	 set_variable = { var = usa.MA_votes value = 12 }
@@ -2032,7 +2024,7 @@ country_event = {
 	play_song = MTHOTN
 	}
 	set_country_flag = support_mcclellan
-	set_country_flag = 1864_campaign_start
+	set_country_flag = acw_1864_campaign_start
 	set_variable = { var = usa.sponsor_numbers value = 0 }
 	set_variable = { var = usa.supporters_numbers value = 0 }
 	unlock_decision_category_tooltip = USA_1864_campaign
@@ -2208,7 +2200,7 @@ country_event = {
  
 	trigger = {
 	has_country_flag = support_lincoln
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 	has_character = USA_abraham_lincoln
 	}
 	
@@ -2266,7 +2258,7 @@ country_event = {
 	has_country_flag = support_lincoln
 	has_country_flag = support_mcclellan
 	}
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 	}
 	
 	fire_only_once = yes
@@ -2312,7 +2304,7 @@ country_event = {
 	has_country_flag = support_lincoln
 	has_country_flag = support_mcclellan
 	}
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 	}
 	
 	fire_only_once = yes
@@ -2348,7 +2340,7 @@ country_event = {
 	has_country_flag = support_lincoln
 	has_country_flag = support_mcclellan
 	}
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 	}
 	
 	fire_only_once = yes
@@ -2387,7 +2379,7 @@ country_event = {
 	has_country_flag = support_lincoln
 	has_country_flag = support_mcclellan
 	}
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 	}
 	
 	fire_only_once = yes
@@ -2416,7 +2408,7 @@ country_event = {
 	has_country_flag = support_lincoln
 	has_country_flag = support_mcclellan
 	}
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 	}
 	
 	fire_only_once = yes
@@ -2451,7 +2443,7 @@ country_event = {
 	trigger = {
 	date > 1864.2.20
 	has_country_flag = support_lincoln
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 	CSA = {
 			surrender_progress > 0.55
 		}
@@ -2499,7 +2491,7 @@ country_event = {
 	trigger = {
 	date > 1864.3.1
 	has_country_flag = support_lincoln
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 	USA = {
 	controls_province = 346
 	}
@@ -2550,7 +2542,7 @@ country_event = {
 	has_country_flag = support_lincoln
 	has_country_flag = support_mcclellan
 	}
-	has_country_flag = 1864_campaign_start
+	has_country_flag = acw_1864_campaign_start
 	CSA = {
 			surrender_progress < 0.33
 		}
@@ -2723,7 +2715,6 @@ country_event = {
  mean_time_to_happen = { days = 1 } 
 	
 	fire_only_once = yes
-	fixed_random_seed = no
 	is_triggered_only = yes
 	
  option = {
@@ -2776,7 +2767,6 @@ country_event = {
  mean_time_to_happen = { days = 1 } 
 	
 	fire_only_once = yes
-	fixed_random_seed = no
 	is_triggered_only = yes
 	
 	option = {
@@ -3369,7 +3359,6 @@ state_event = {
     id = usa.1790
 		 title = usa.1790.t
 		desc = usa.1790.d
-    days = 5 
    	fire_only_once = yes
 	
 	is_triggered_only = yes
@@ -3405,7 +3394,7 @@ state_event = {
 	has_country_flag = CIVIL_WAR
 	has_war_with = CSA
 	NOT = {
-	has_global_flag = 1862_4_BOOKMARKS
+	has_global_flag = acw_1862_4_bookmarks
 	}
 	}
 	option = {
