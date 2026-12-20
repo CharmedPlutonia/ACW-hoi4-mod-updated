@@ -29,7 +29,7 @@ SIO_little_crow={
 			defense_skill = 4
 			planning_skill = 1
 			logistics_skill = 1
-			legacy_id=6
+			legacy_id=6001
 		}
 	}
 	SIO_shakopee={
@@ -46,7 +46,7 @@ SIO_little_crow={
 			defense_skill = 3
 			planning_skill = 1
 			logistics_skill = 1
-			legacy_id=6
+			legacy_id=6002
 		}
 	}
 }
