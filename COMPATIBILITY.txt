@@ -1,0 +1,42 @@
+ACW 1861-1865 EN.Ver.1.13, brought forward to Hearts of Iron IV 1.20
+without rewriting the Civil War content.
+
+What changed
+- supported_version is now 1.20.*. The mod no longer claims to be for 1.11.
+- Removed the absolute path and the dead Steam workshop id from descriptor.mod.
+  That path pointed at a different PC, so the launcher could not find the mod.
+- Deleted common/defines/00_defines.lua and 00_graphics.lua. They were a full
+  copy of the 1.11 defines. On 1.12 through 1.20 the game adds new defines,
+  and replacing the whole table crashes or breaks startup. The Civil War
+  numbers that file actually changed now live in
+  common/defines/zz_acw_overrides.lua, and the rest of the defines come
+  from your installed game.
+- common/technologies is now a replace_path, so tech files added after 1.11
+  (air designer, special-project techs, and so on) do not get injected into
+  the 1861 tree. The mod's own tech files are unchanged.
+- localisation/english/countries_l_english.yml now has a UTF-8 BOM, which
+  HOI4 requires or it ignores the file.
+
+What was not rewritten
+Focus trees, events, decisions, characters, map, units, ideas, and history
+are the original 1.13 files.
+
+Install
+1. Put this folder in:
+   Documents/Paradox Interactive/Hearts of Iron IV/mod/ACWEN
+2. Next to it (in the mod folder's parent, the "mod" directory), a file
+   named ACWEN.mod:
+     name="ACW 1861-1865 EN.Ver.1.13"
+     path="mod/ACWEN"
+     supported_version="1.20.*"
+3. Unsubscribe the removed workshop item (2689678339) if it is still listed,
+   or the launcher may load the old copy instead.
+4. Start the game on 1.20.x with every other mod off. Then open
+   Documents/Paradox Interactive/Hearts of Iron IV/logs/error.log.
+
+If it still will not boot
+The interface files combatlogview.gui, eventwindow.gui, and Technologies.gfx
+are still the 1.11 copies, because they are part of the original UI. If the
+game dies while opening an event or the tech screen, move those three files
+out of interface/ and try again. That falls back to the 1.20 windows and
+keeps the rest of the mod.
