@@ -135,9 +135,7 @@ recruit_character = USA_andrew_johnson
 	add_to_variable = { var = representatives_support value = 32 }
 }
 #characters
-recruit_character = USA_WSH
-recruit_character = USA_LYON
-recruit_character = USA_Dicksen_baker
+recruit_character = USA_Winfield_S_Hancock
 recruit_character = USA_james_buchanan
 recruit_character = USA_abraham_lincoln
 recruit_character = USA_U_S_Grant
@@ -215,7 +213,7 @@ if = {
 	}
 }
 if = {
-	limit = { has_dlc = "Man the Guns" }
+	limit = { has_dlc = "Man the Guns" } }
 	set_technology = {
 		basic_naval_mines = 1
 		submarine_mine_laying = 1
@@ -244,7 +242,7 @@ american_slavery_usa
 runaway_slave_law
 JB_FLOYD
 corn_is_king_trade
-USA_winfield_scott
+winfield_scott
 }
 set_politics = {
 	ruling_party = democratic
