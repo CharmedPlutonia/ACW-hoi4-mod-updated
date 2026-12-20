@@ -32,7 +32,7 @@ border_states_for_both_gui = {
 								is_fully_controlled_by = CSA
 								}
 							}
-						is_control_by = USA
+						is_controlled_by = USA
 					 }
          		}
 				 CSA_Maryland_visible = {
@@ -53,7 +53,7 @@ border_states_for_both_gui = {
 							is_fully_controlled_by = CSA
 							}
 							}
-							is_control_by = USA
+							is_controlled_by = USA
 					 }
 					}
 					CSA_Missouri_visible = {
@@ -74,7 +74,7 @@ border_states_for_both_gui = {
 								is_fully_controlled_by = CSA
 								}
 							}
-								is_control_by = USA
+								is_controlled_by = USA
 						 }
 						}
 						WVA_csa_visible = {
@@ -95,7 +95,7 @@ border_states_for_both_gui = {
 									is_fully_controlled_by = CSA
 									}
 								}
-								is_control_by = USA
+								is_controlled_by = USA
 							 }
 							}
 							Kentucky_csa_visible = {
@@ -116,7 +116,7 @@ border_states_for_both_gui = {
 											is_fully_controlled_by = CSA
 											}
 									}
-									is_control_by = USA
+									is_controlled_by = USA
 								 }
 								}
 						}

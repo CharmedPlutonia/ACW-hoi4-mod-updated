@@ -55,3 +55,14 @@ Second pass, from the 1.20 error log
 - Vanilla files for MIOs, balance of power, raids, faction goals, medals,
   dynamic modifiers, and AI tank/ship designs are no longer loaded. They were
   erroring because this total conversion replaces ideas, techs, and triggers.
+
+Third pass, from the second 1.20 log
+- 239 files named .dds were actually JPEG, PNG, GIF, or WEBP. The game reads the
+  header as a texture size and then hits "Failed allocate data buffer". They are
+  real 32-bit DDS now. Portraits, the minimap, and several loading screens were in that set.
+- The 1860s ship variants in the USA and CSA history files used modern module slots
+  the hulls no longer accept, so those variant blocks are commented out.
+- Decision allowed blocks no longer use has_decision. Navy idea modifiers and
+  exists / is_controlled_by typos in the USA ideas and border-state GUI were corrected.
+- replace_path was removed for medals, factions, raids, balance of power, dynamic
+  modifiers, and MIOs. Emptying those databases is a known cause of this same crash.

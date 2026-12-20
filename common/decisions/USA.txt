@@ -8,7 +8,7 @@ USA_1864_campaign = {
 			original_tag = USA
 # 			has_country_flag = support_lincoln
 			NOT = {
-			has_decision = count_on_pools
+# 			has_decision = count_on_pools
 			}
 		}
 	
@@ -65,7 +65,7 @@ USA_1864_campaign = {
 			original_tag = USA
 # 			has_country_flag = support_lincoln
 			NOT = {
-			has_decision = count_on_pools
+# 			has_decision = count_on_pools
 			}
 		}
 	
@@ -121,7 +121,7 @@ USA_1864_campaign = {
 			original_tag = USA
 # 			has_country_flag = support_lincoln
 			NOT = {
-			has_decision = count_on_pools
+# 			has_decision = count_on_pools
 			}
 		}
 	
@@ -177,7 +177,7 @@ USA_1864_campaign = {
 			original_tag = USA
 # 			has_country_flag = support_lincoln
 			NOT = {
-			has_decision = count_on_pools
+# 			has_decision = count_on_pools
 			}
 		}
 	
@@ -235,7 +235,7 @@ USA_1864_campaign = {
 			original_tag = USA
 # 			has_country_flag = support_lincoln
 			NOT = {
-			has_decision = count_on_pools
+# 			has_decision = count_on_pools
 			}
 		}
 	
@@ -293,7 +293,7 @@ USA_1864_campaign = {
 			original_tag = USA
 # 			has_country_flag = support_lincoln
 			NOT = {
-			has_decision = count_on_pools
+# 			has_decision = count_on_pools
 			}
 		}
 	
@@ -351,7 +351,7 @@ USA_1864_campaign = {
 			original_tag = USA
 # 			has_country_flag = support_lincoln
 			NOT = {
-			has_decision = count_on_pools
+# 			has_decision = count_on_pools
 			}
 		}
 	
@@ -409,7 +409,7 @@ USA_1864_campaign = {
 			original_tag = USA
 # 			has_country_flag = support_mcclellan
 			NOT = {
-			has_decision = count_on_pools
+# 			has_decision = count_on_pools
 			}
 		}
 	
@@ -467,7 +467,7 @@ USA_1864_campaign = {
 			original_tag = USA
 # 			has_country_flag = support_mcclellan
 			NOT = {
-			has_decision = count_on_pools
+# 			has_decision = count_on_pools
 			}
 		}
 	
@@ -525,7 +525,7 @@ USA_1864_campaign = {
 			original_tag = USA
 # 			has_country_flag = support_mcclellan
 			NOT = {
-			has_decision = count_on_pools
+# 			has_decision = count_on_pools
 			}
 		}
 	
@@ -583,7 +583,7 @@ USA_1864_campaign = {
 			original_tag = USA
 # 			has_country_flag = support_mcclellan
 			NOT = {
-			has_decision = count_on_pools
+# 			has_decision = count_on_pools
 			}
 		}
 	
@@ -641,7 +641,7 @@ USA_1864_campaign = {
 			original_tag = USA
 # 			has_country_flag = support_lincoln
 			NOT = {
-			has_decision = count_on_pools
+# 			has_decision = count_on_pools
 			}
 		}
 	
@@ -702,7 +702,7 @@ USA_1864_campaign = {
 			original_tag = USA
 # 			has_country_flag = support_mcclellan
 			NOT = {
-			has_decision = count_on_pools
+# 			has_decision = count_on_pools
 			}
 		}
 	
@@ -759,7 +759,7 @@ USA_1864_campaign = {
 			original_tag = USA
 # 			has_country_flag = support_mcclellan
 			NOT = {
-			has_decision = count_on_pools
+# 			has_decision = count_on_pools
 			}
 		}
 	
@@ -815,7 +815,7 @@ USA_1864_campaign = {
 			original_tag = USA
 # 			has_country_flag = support_mcclellan
 			NOT = {
-			has_decision = count_on_pools
+# 			has_decision = count_on_pools
 			}
 		}
 	
@@ -872,7 +872,7 @@ USA_1864_campaign = {
 			original_tag = USA
 # 			has_country_flag = support_mcclellan
 			NOT = {
-			has_decision = count_on_pools
+# 			has_decision = count_on_pools
 			}
 		}
 	
@@ -930,7 +930,7 @@ USA_1864_campaign = {
 # 			has_country_flag = support_mcclellan
 			}
 			NOT = {
-			has_decision = count_on_pools
+# 			has_decision = count_on_pools
 			}
 		}
 	
@@ -999,9 +999,9 @@ campaign_of_enemy = {
 # 			has_country_flag = support_mcclellan
 			}
 			NOT = {
-			has_decision = count_on_pools
-			has_decision = USA_38th_congress
-			has_decision = USA_37th_congress_de
+# 			has_decision = count_on_pools
+# 			has_decision = USA_38th_congress
+# 			has_decision = USA_37th_congress_de
 			}
 		}
 	
@@ -2361,8 +2361,8 @@ USA_1864_campaigning = {
 # 			has_country_flag = support_mcclellan
 			}
 			NOT = {
-		has_decision = USA_38th_congress
-		has_decision = USA_37th_congress_de
+# 		has_decision = USA_38th_congress
+# 		has_decision = USA_37th_congress_de
 		}
 		}
 	
@@ -2604,8 +2604,8 @@ USA_1864_campaigning = {
 # 			has_country_flag = support_mcclellan
 			}
 			NOT = {
-		has_decision = USA_38th_congress
-		has_decision = USA_37th_congress_de
+# 		has_decision = USA_38th_congress
+# 		has_decision = USA_37th_congress_de
 		}
 		}
 	
@@ -2754,8 +2754,8 @@ USA_1864_campaigning = {
 # 			has_country_flag = support_mcclellan
 			}
 			NOT = {
-		has_decision = USA_38th_congress
-		has_decision = USA_37th_congress_de
+# 		has_decision = USA_38th_congress
+# 		has_decision = USA_37th_congress_de
 		}
 		}
 	
@@ -2904,8 +2904,8 @@ USA_1864_campaigning = {
 # 			has_country_flag = support_mcclellan
 			}
 			NOT = {
-		has_decision = USA_38th_congress
-		has_decision = USA_37th_congress_de
+# 		has_decision = USA_38th_congress
+# 		has_decision = USA_37th_congress_de
 		}
 		}
 	
@@ -3058,8 +3058,8 @@ USA_1864_campaigning = {
 # 			has_country_flag = support_mcclellan
 			}
 			NOT = {
-		has_decision = USA_38th_congress
-		has_decision = USA_37th_congress_de
+# 		has_decision = USA_38th_congress
+# 		has_decision = USA_37th_congress_de
 		}
 		}
 	
@@ -3274,8 +3274,8 @@ USA_1864_campaigning = {
 # 			has_country_flag = support_mcclellan
 			}
 			NOT = {
-		has_decision = USA_38th_congress
-		has_decision = USA_37th_congress_de
+# 		has_decision = USA_38th_congress
+# 		has_decision = USA_37th_congress_de
 		}
 		}
 	
@@ -3486,8 +3486,8 @@ USA_1864_campaigning = {
 # 			has_country_flag = support_mcclellan
 			}
 			NOT = {
-		has_decision = USA_38th_congress
-		has_decision = USA_37th_congress_de
+# 		has_decision = USA_38th_congress
+# 		has_decision = USA_37th_congress_de
 		}
 		}
 	
