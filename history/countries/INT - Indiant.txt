@@ -1,0 +1,40 @@
+capital = 61
+
+1862.4.1 = {
+ oob = "indian_territory"
+}
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+set_convoys = 20
+
+1861.4.17 = {
+		declare_war_on = {
+		target = OKL
+		type = annex_everything
+	}
+		add_ideas = indian_civil_war
+		add_manpower = 4000
+}
+set_politics = {
+	ruling_party = democratic
+	last_election = "1836.1.1"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 30
+	fascism = 30
+	communism = 20
+	neutrality = 20
+}
+create_country_leader = {
+	name = "John Ross"
+	picture = "John_Ross_of_the_Cherokee.dds"
+	expire = "1865.4.1"
+	ideology = liberalism
+	traits = {
+		
+	}
+}

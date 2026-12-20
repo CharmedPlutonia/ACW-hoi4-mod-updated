@@ -1,0 +1,34 @@
+bookmarks = {
+	bookmark = {
+		name = "GATHERING_STORM_NAME"
+		desc = "GATHERING_STORM_DESC"
+		date = 1860.10.31.12
+		picture = "GFX_select_date_1936"
+		default_country = "USA"
+		default = yes
+		
+		"USA"={
+			history = "USA_ACW_1861_DESC"
+			ideology = democratic
+			ideas = {
+			secseed_crisis
+			american_slavery_usa
+			runaway_slave_law
+			}
+			focuses = {
+			USA_first_address
+			USA_emancipation_proclamation
+			USA_end_of_us_slavery_13th_amd
+			}
+		}     
+		
+		# minors from DLC ####
+
+		
+
+		effect = {
+			randomize_weather = 12345 # <- Obligatory in every bookmark !
+			#123 = { rain_light = yes }
+		}
+	}
+}

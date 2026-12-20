@@ -1,0 +1,1020 @@
+division_template = {
+	name = "PACS Volunteers"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+	}
+	support ={
+		engineer ={ x = 0 y = 0}
+		recon = {x=0 y=1}
+		artillery = { x = 0 y = 2 }
+	}
+
+	priority = 1
+}
+
+division_template = {
+	name = "Fort Guard"
+
+	regiments = {
+		fortguard = { x = 0 y = 0 }
+		fortguard = { x = 0 y = 1 }
+	}
+
+	priority = 1
+}
+
+division_template = {
+	name = "PACS Cavalry"
+
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 0 y = 2 }
+		cavalry = { x = 0 y = 3 }
+		artillery_brigade = { x = 0 y = 4 }
+	}
+	support ={
+		engineer ={ x = 0 y = 0}
+		recon = {x=0 y=1}
+	}
+
+	priority = 1
+}
+
+division_template = {
+	name = "CS Militia"
+
+	regiments = {
+		Militia = { x = 0 y = 0 }
+		Militia = { x = 0 y = 1 }
+		Militia = { x = 0 y = 2 }
+		Militia = { x = 0 y = 3 }
+	}
+	priority = 1
+}
+
+division_template = {
+	name = "PACS Artillery"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		artillery_brigade = { x = 0 y = 1 }
+		artillery_brigade = { x = 0 y = 2 }
+		artillery_brigade = { x = 0 y = 3 }
+		artillery_brigade = { x = 0 y = 4 }
+	}
+	support ={
+		engineer ={ x = 0 y = 0}
+		recon = {x=0 y=1}
+	}
+
+	priority = 1
+}
+Units = {
+	#DEP.of Southwestern Virginia
+	division = {
+		name = "Dep.of Southwestern Virginia Heth's Brigade"
+		location = 7574
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Dep.of Southwestern Virginia Mccausland's Brigade"
+		location = 7574
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Dep.of Southwestern Virginia Marshall's Brigade"
+		location = 7574
+		division_template = "PACS Cavalry"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.7
+	}
+	#Department of Norfolk
+	division = {
+		name = "Department of Norfolk Mahone's Brigade"
+		location = 4694
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Department of Norfolk Mahone's Brigade"
+		location = 4694
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Department of Norfolk Blanchard's Brigade"
+		location = 4694
+		division_template = "CS Militia"
+		start_experience_factor = 0
+		start_equipment_factor = 0.2
+	}
+	division = {
+		name = "Department of Norfolk Armistead's Brigade"
+		location = 4694
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.6
+	}
+	division = {
+		name = "Department of Norfolk Wright's Brigade"
+		location = 4694
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Department of Norfolk Huger's Artillery"
+		location = 4694
+		division_template = "PACS Artillery"
+		start_experience_factor = 0
+		start_equipment_factor = 0.1
+	}
+	#Lovell's Command
+		division = {
+		name = "Lovell's Command Trigg's Brigade"
+		location = 2132
+		division_template = "CS Militia"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Lovell's Command Trigg's Brigade"
+		location = 2132
+		division_template = "CS Militia"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+	}
+	#Army of East Tennessee
+	division = {
+		name = "Army of East Tennessee Leadbetter's Brigade"
+		location = 3053
+		division_template = "CS Militia"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of East Tennessee Stevenson's Brigade"
+		location = 3053
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of East Tennessee Stevenson's Brigade"
+		location = 3053
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of East Tennessee Reynold's Brigade"
+		location = 3053
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.6
+	}
+	division = {
+		name = "Army of East Tennessee Barton's Brigade"
+		location = 3053
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of East Tennessee Allston's Brigade"
+		location = 3053
+		division_template = "PACS Cavalry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.6
+	}
+	division = {
+		name = "Army of East Tennessee Tennessee Cavalry"
+		location = 3053
+		division_template = "PACS Cavalry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of East Tennessee Tennessee Cavalry"
+		location = 3053
+		division_template = "PACS Cavalry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of East Tennessee Smith's Artillery"
+		location = 3053
+		division_template = "PACS Artillery"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.2
+	}
+	#Army of the West
+	division = {
+		name = "Army of West 1st Division 1st Brigade"
+		location = 4737
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of West 1st Division 2nd Brigade"
+		location = 4737
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of West 1st Division 3rd Brigade"
+		location = 4737
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of West 1st Division 4th Brigade"
+		location = 4737
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of West 1st Division Cavalry Brigade"
+		location = 4737
+		division_template = "PACS Cavalry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Army of West 2nd Division Moore's Brigade"
+		location = 4737
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.4
+	}
+	division = {
+		name = "Army of West 2nd Division Cabell's Brigade"
+		location = 4737
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of West 2nd Division Phifer's Brigade"
+		location = 4737
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of West Artillery Batteries"
+		location = 4737
+		division_template = "PACS Artillery"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	#Army of the Valley District
+		division = {
+		name = "Army of the Valley District Johnson's Brigade"
+		location = 7397
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of the Valley District Johnson's Brigade"
+		location = 7397
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of the Valley District Conner's Brigade"
+		location = 7397
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of the Valley District Scott's Brigade"
+		location = 7397
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of the Valley District Stonewall's Brigade"
+		location = 7397
+		division_template = "PACS Volunteers"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+	}
+		division = {
+		name = "Army of the Valley District Burk's Brigade"
+		location = 7397
+		division_template = "CS Militia"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of the Valley District Fulkerson's Brigade"
+		location = 7397
+		division_template = "CS Militia"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Valley District Artillery Batteries"
+		location = 7397
+		division_template = "PACS Artillery"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.2
+	}
+	#Army of Mississippi
+		division = {
+		name = "Army of Mississippi 1st Corps Clark's Division Russel's Brigade"
+		location = 267
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Mississippi 1st Corps Clark's Division Russel's Brigade"
+		location = 267
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Mississippi 1st Corps Clark's Division Stewart's Brigade"
+		location = 267
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Mississippi 1st Corps Clark's Division Stewart's Brigade"
+		location = 267
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Mississippi 1st Corps Cheatham's Division Johnson's Brigade"
+		location = 267
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+		division = {
+		name = "Army of Mississippi 1st Corps Cheatham's Division Stephens's Brigade"
+		location = 267
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Mississippi 1st Corps Cheatham's Division Stephens's Brigade"
+		location = 267
+		division_template = "PACS Cavalry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.5
+	}
+	division = {
+		name = "Army of Mississippi 1st Corps Artillery"
+		location = 267
+		division_template = "PACS Artillery"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Mississippi 2nd Corps Ruggle's Division Gibson's Brigade"
+		location = 519
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Mississippi 2nd Corps Ruggle's Division Gibson's Brigade"
+		location = 519
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Mississippi 2nd Corps Ruggle's Division Anderson's Brigade"
+		location = 519
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Mississippi 2nd Corps Ruggle's Division Pond's Brigade"
+		location = 519
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Mississippi 2nd Corps Ruggle's Division Pond's Brigade"
+		location = 519
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Mississippi 2nd Corps Wither's Division Gladden's Brigade"
+		location = 519
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Mississippi 2nd Corps Wither's Division Gladden's Brigade"
+		location = 519
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Mississippi 2nd Corps Wither's Division Chalmers's Brigade"
+		location = 519
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Mississippi 2nd Corps Wither's Division Chalmers's Brigade"
+		location = 519
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Mississippi 2nd Corps Wither's Division Jackson's Brigade"
+		location = 519
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Mississippi 2nd Corps Clanton's Brigade"
+		location = 267
+		division_template = "PACS Cavalry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		name = "Army of Mississippi 2nd Corps Artillery"
+		location = 267
+		division_template = "PACS Artillery"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+		division = {
+		name = "Army of Mississippi 3rd  Hindman's Brigade"
+		location = 7871
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+		division = {
+		name = "Army of Mississippi 3rd  Corps Hindman's Brigade"
+		location = 7871
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Mississippi 3rd  Corps Hindman's Brigade"
+		location = 7871
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+		division = {
+		name = "Army of Mississippi 3rd Corps Cleburne's Brigade"
+		location = 7871
+		division_template = "CS Militia"
+		start_experience_factor = 0.6
+		start_equipment_factor = 1
+	}
+		division = {
+		name = "Army of Mississippi 3rd Corps Cleburne's Brigade"
+		location = 7871
+		division_template = "CS Militia"
+		start_experience_factor = 0.6
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Mississippi 3rd Corps Wood's Brigade"
+		location = 7871
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Mississippi 3rd Corps Wood's Brigade"
+		location = 7871
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Mississippi 3rd Corps Artillery"
+		location = 7871
+		division_template = "PACS Artillery"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.5
+	}
+	division = {
+		name = "Army of Mississippi Reserve Corps Trabue's Brigade"
+		location = 1959
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Mississippi Reserve Corps Trabue's Brigade"
+		location = 1959
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Mississippi Reserve Corps Bowen's Brigade"
+		location = 1959
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Mississippi Reserve Corps Statham's Brigade"
+		location = 1959
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Mississippi Forrest's Cavalry"
+		location = 1959
+		division_template = "PACS Cavalry"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+	}
+	#ANV
+	division = {
+		name = "Army of Northern Virginia Right Wing Mclaws'Division Mclaws's Brigade"
+		location = 7441
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Right Wing Mclaws'Division Griffith's Brigade"
+		location = 7441
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Right Wing Mclaws'Division Kershaw's Brigade"
+		location = 7441
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Right Wing Mclaws'Division Kershaw's Brigade"
+		location = 7441
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Right Wing Mclaws'Division Cobb's Brigade"
+		location = 7441
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Right Wing Mclaws'Division Cobb's Brigade"
+		location = 7441
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Right Wing Toombs'Division Toombs's Brigade"
+		location = 7441
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Right Wing Toombs'Division Jone's Brigade"
+		location = 7441
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Right Wing Toombs'Division Jone's Brigade"
+		location = 7441
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Right Wing Artillery"
+		location = 7441
+		division_template = "PACS Artillery"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.5
+	}
+	division = {
+		name = "Army of Northern Virginia Center  A.P Hill's Brigade"
+		location = 14966
+		division_template = "CS Militia"
+		start_experience_factor = 0.8
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Center  A.P Hill's Brigade"
+		location = 14966
+		division_template = "CS Militia"
+		start_experience_factor = 0.8
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Center  Anderson's Brigade"
+		location = 14966
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Center  Anderson's Brigade"
+		location = 14966
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Center  Colston's Brigade"
+		location = 14966
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Center  Pickett's Brigade"
+		location = 14966
+		division_template = "CS Militia"
+		start_experience_factor = 0.5
+		start_equipment_factor = 1
+	}
+		division = {
+		name = "Army of Northern Virginia Center  Wilcox's Brigade"
+		location = 14966
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Center  Wilcox's Brigade"
+		location = 14966
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Center  Winston's Brigade"
+		location = 14966
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+		division = {
+		name = "Army of Northern Virginia Center Artillery"
+		location = 14966
+		division_template = "PACS Artillery"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.25
+	}
+	division = {
+		name = "Army of Northern Virginia Reserve Whiting's Brigade"
+		location = 4701
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Reserve Whiting's Brigade"
+		location = 4701
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Reserve Hood's Brigade"
+		location = 4701
+		division_template = "CS Militia"
+		start_experience_factor = 0.7
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Reserve Hood's Brigade"
+		location = 4701
+		division_template = "CS Militia"
+		start_experience_factor = 0.7
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Reserve Hampton's Brigade"
+		location = 4701
+		division_template = "CS Militia"
+		start_experience_factor = 0.8
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Reserve Anderson's Brigade"
+		location = 4701
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Reserve Pettigrew's Brigade"
+		location = 4701
+		division_template = "CS Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Reserve Artillery"
+		location = 4701
+		division_template = "PACS Artillery"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.25
+	}
+	division = {
+		name = "Army of Northern Virginia Artillery Reserve"
+		location = 1182
+		division_template = "PACS Artillery"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.5
+	}
+	division = {
+		name = "Army of Northern Virginia Stuart's Cavalry"
+		location = 1182
+		division_template = "PACS Cavalry"
+		start_experience_factor = 1
+		start_equipment_factor = 0.9
+	}
+		division = {
+		name = "Army of Northern Virginia Left Wing Early's Division Terry's Brigade"
+		location = 4841
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Left Wing Early's Division Terry's Brigade"
+		location = 4841
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+		division = {
+		name = "Army of Northern Virginia Left Wing Early's Division Rode's Brigade"
+		location = 4841
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Left Wing Rains's Division O'Neal's Brigade"
+		location = 4841
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Left Wing Rains's Division O'Neal's Brigade"
+		location = 4841
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Left Wing Rains's Division Featherston's Brigade"
+		location = 4841
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Left Wing Rains's Division Nelson's Brigade"
+		location = 4841
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Left Wing Rains's Division Nelson's Brigade"
+		location = 4841
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Left Wing Ewell's Division Elzey's Brigade"
+		location = 4841
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Left Wing Ewell's Division Trimble's Brigade"
+		location = 4841
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Left Wing Ewell's Division Trimble's Brigade"
+		location = 4841
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Left Wing Ewell's Division Taylor's Brigade"
+		location = 4841
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Army of Northern Virginia Left Wing Ewell's Division Taylor's Brigade"
+		location = 4841
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+division = {
+		name = "Army of Northern Virginia Left Wing Ewell's Division Munford's Brigade"
+		location = 4841
+		division_template = "PACS Cavalry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}	
+	division = {
+		name = "Army of Northern Virginia Left Wing Artillery"
+		location = 4841
+		division_template = "PACS Artillery"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}	
+	#
+	division = {
+		name = "Mccown's Division Walker's Brigade"
+		location = 5665
+		division_template = "Militia"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.7
+	}	
+	division = {
+		name = "Mccown's Division Cabell's Brigade"
+		location = 5665
+		division_template = "Militia"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.7
+	}	
+		division = {
+		name = "Mccown's Division Artillery"
+		location = 4841
+		division_template = "PACS Artillery"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}	
+	#Fort Guards
+	division = {
+		name = "Fort Pulaski Guard"
+		location = 2255
+		division_template = "Fort Guard"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}	
+	division = {
+		name = "Fort Wagner Guard"
+		location = 14958
+		division_template = "Fort Guard"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}	
+	division = {
+		name = "Fort Fisher Guard"
+		location = 14957
+		division_template = "Fort Guard"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}	
+	division = {
+		name = "Fort Sumter Guard"
+		location = 14954
+		division_template = "Fort Guard"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}	
+	division = {
+		name = "Pensacola Guard"
+		location = 4142
+		division_template = "Fort Guard"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}	
+	division = {
+		name = "Fort Jackson Guard"
+		location = 8368
+		division_template = "Fort Guard"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}	
+		division = {
+		name = "Fort Jackson Guard"
+		location = 8368
+		division_template = "Fort Guard"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}	
+		division = {
+		name = "Charlestown Guard"
+		location = 7952
+		division_template = "Fort Guard"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}	
+		division = {
+		name = "Fort Norfolk Guard"
+		location = 4694
+		division_template = "Fort Guard"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}	
+	division = {
+		name = "Department of North Carolina Infantry"
+		location = 1355
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}	
+	division = {
+		name = "Department of North Carolina Infantry"
+		location = 1355
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}	
+	division = {
+		name = "Department of North Carolina Infantry"
+		location = 1355
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}	
+	division = {
+		name = "Department of North Carolina Infantry"
+		location = 1355
+		division_template = "CS Militia"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}	
+	division = {
+		name = "Army of New Mexico Dragoons"
+		location = 2349
+		division_template = "PACS Cavalry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}	
+	division = {
+		name = "Army of New Mexico Dragoons"
+		location = 2349
+		division_template = "PACS Cavalry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}	
+	#
+}

@@ -1,0 +1,47 @@
+bookmarks = {
+	bookmark = {
+		name = "BATTLE_OF_SHILOH_AND_PENINSULA_NAME"
+		desc = "BATTLE_OF_SHILOH_AND_PENINSULA_DESC"
+		date = 1862.4.1.12
+		picture = "GFX_select_date_1939"
+		default_country = "USA"
+		default = yes
+		
+		"USA"={
+			history = "USA_ACW_1862_4_DESC"
+			ideology = democratic
+			ideas = {
+			secseed_crisis
+			american_slavery_usa
+			runaway_slave_law
+			}
+			focuses = {
+			USA_regular_army_2
+			USA_slavery_in_washington
+			USA_confiscation_act_1862
+			}
+		}     
+		"CSA"={
+			history = "CSA_ACW_1862_4_DESC"
+			ideology = democratic
+			ideas = {
+			
+			
+			
+			}
+			focuses = {
+			CSA_TREATY_WITH_CHICKASAW_AND_Choctaw
+			CSA_1862_Conscription_act
+			CSA_twenty_negro_law
+			}
+		}
+		# minors from DLC ####
+
+		
+
+		effect = {
+			randomize_weather = 12345 # <- Obligatory in every bookmark !
+			#123 = { rain_light = yes }
+		}
+	}
+}

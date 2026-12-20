@@ -1,0 +1,56 @@
+
+state={
+	id=61
+	name="STATE_61"
+	history={
+	set_demilitarized_zone = yes
+		owner = USA
+		add_core_of = USA
+		add_core_of = OKL
+		add_core_of = INT
+		add_core_of = CSA
+		buildings = {
+			infrastructure = 1
+			arms_factory = 1
+			industrial_complex = 1
+		}
+		victory_points = { 2651 1 }
+		victory_points = { 1917 1 }
+		victory_points = { 7891 1 }
+		victory_points = { 7869 1 }
+		1861.4.12 = {
+		owner = OKL
+		controller = OKL
+		set_demilitarized_zone = no
+		INT = {
+		set_province_controller = 229
+		set_province_controller = 3809
+		set_province_controller = 91
+		set_province_controller = 7820
+		set_province_controller = 5759
+		set_province_controller = 2064
+		set_province_controller = 1401
+		set_province_controller = 7816
+		set_province_controller = 4295
+		set_province_controller = 4346
+		set_province_controller = 7811
+		set_province_controller = 4601
+		set_province_controller = 2826
+		set_province_controller = 7783 
+		set_province_controller = 1453
+		set_province_controller = 7826
+		set_province_controller = 7845
+		set_province_controller = 1917
+		set_province_controller = 3696
+		}
+		}
+	}
+
+	provinces={
+		7 32 91 229 284 300 658 922 976 1203 1401 1447 1453 1474 1549 1632 1809 1895 1917 2064 2110 2221 2381 2511 2522 2651  2765 2767 2826 2828 2854 2915 3019 3096 3107 3185 3296 3556 3631 3669 3696 3809 4079 4295 4346 4601 4703 5286 5299 5377 5471 5585 5730 5759 5776 5843 5874 7783 7811 7816 7820 7826 7845 7848 7865 7869 7878 7882 7891 7896 7901 7912 7915 7919 7928 7933 7934 7940 7944 7948 7949 7950 7958 7962 7971 7976 7990 7996 7999 8003 8025 8026 8043 8044 8063 8064 14919 14923 14926 14928 14931 
+	}
+	manpower=55000
+	state_category=rural
+	buildings_max_level_factor=1.000
+	local_supplies=1.0 
+}

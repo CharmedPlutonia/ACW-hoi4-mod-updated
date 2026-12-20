@@ -1,0 +1,137 @@
+
+scripted_gui = {
+    
+	flag_change_main_container = {
+        window_name = flag_change_main_container_window
+        context_type = player_context
+		
+		visible = {
+		has_global_flag = flag_open
+		}
+		effects = {
+		flag_change_main_container_exit_btn_click = { 
+				clr_global_flag = flag_open  
+				#clean up everything
+			}
+			CSA_CSMC_click = { 
+			set_cosmetic_tag = CSMC
+			}
+			CSA_Bonnie_Blue_flag_click = { 
+			set_cosmetic_tag = BONNIE
+			}
+			CSA_Confederate_flag_click = {
+			set_cosmetic_tag = BATTLEFLAG_CSA
+			}
+			CSA_Stainlessbannerpainesville_click = {
+			set_cosmetic_tag = painesville
+			}
+			CSA_FLAG_OF_ANV_click = {
+			set_cosmetic_tag = ANV
+			}
+			CSA_Army_of_the_Trans_Mississippi_Flag_click = {
+			set_cosmetic_tag = ATM
+			}
+			CSA_Naval_jack_click = {
+			set_cosmetic_tag = CSANAVAL
+			}
+			CSA_flag_polks_corps_click = {
+			set_cosmetic_tag = POLK
+			}
+			CSA_Fortfisherrecreation_click = {
+			set_cosmetic_tag = Fisher
+			}
+			USA_FORT_SUMTER_FLAG_click = {
+			set_cosmetic_tag = Sumter
+			}
+			USA_36_STAR_WAGON_click = {
+			set_cosmetic_tag = wagon
+			}
+			USA_FLAG_1863_1865_click = {
+			set_cosmetic_tag = union
+			}
+		}
+		triggers = {
+			CSA_CSMC_visible = {
+			TAG = CSA
+			}
+			CSA_Confederate_flag_visible = {
+			TAG = CSA
+			}
+			CSA_Stainlessbannerpainesville_visible = {
+			TAG = CSA
+			}
+			CSA_Fortfisherrecreation_visible = {
+			TAG = CSA
+			}
+			CSA_Naval_jack_visible = {
+			TAG = CSA
+			}
+			CSA_Army_of_the_Trans_Mississippi_Flag_visible = {
+			TAG = CSA
+			}
+			CSA_Bonnie_Blue_flag_visible = {
+			TAG = CSA
+			}
+			CSA_FLAG_OF_ANV_visible = {
+			TAG = CSA
+			}
+			CSA_flag_polks_corps_visible = {
+			TAG = CSA
+			}
+			USA_FLAG_1863_1865_visible = {
+			TAG = USA
+			}
+			USA_FORT_SUMTER_FLAG_visible = {
+			TAG = USA
+			}
+			USA_36_STAR_WAGON_visible = {
+			TAG = USA
+			}
+		}
+		properties = {
+			CSA_CSMC = {
+			image = "GFX_CSA_CSMC"
+			}
+			CSA_Confederate_flag = {
+			image = "GFX_CSA_Confederate_flag"
+			}
+			CSA_Stainlessbannerpainesville = {
+			image = "GFX_CSA_Stainlessbannerpainesville"
+			}
+			CSA_Fortfisherrecreation = {
+			image = "GFX_CSA_Fortfisherrecreation"
+			}
+			CSA_Naval_jack = {
+			image = "GFX_CSA_Naval_jack"
+			}
+			CSA_Army_of_the_Trans_Mississippi_Flag = {
+			image = "GFX_CSA_Army_of_the_Trans_Mississippi_Flag"
+			}
+			CSA_Bonnie_Blue_flag = {
+			image = "GFX_CSA_Bonnie_Blue_flag"
+			}
+			CSA_FLAG_OF_ANV = {
+			image = "GFX_CSA_FLAG_OF_ANV"
+			}
+			CSA_flag_polks_corps = {
+			image = "GFX_CSA_flag_polks_corps"
+			}
+			USA_FLAG_1863_1865 = {
+			image = "GFX_USA_FLAG_1863_1865"
+			}
+			USA_FORT_SUMTER_FLAG = {
+			image = "GFX_USA_FORT_SUMTER_FLAG"
+			}
+			USA_36_STAR_WAGON = {
+			image = "GFX_USA_36_STAR_WAGON"
+			}
+		}
+		defined_text = {
+			name = FLAGS
+			
+			text = {
+				localization_key = "FLAGS_desc"
+			}
+		}
+	}	
+}

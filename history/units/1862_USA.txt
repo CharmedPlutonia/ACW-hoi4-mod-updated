@@ -1,0 +1,1828 @@
+division_template = {
+	name = "Fort Guard"
+
+	regiments = {
+		fortguard = { x = 0 y = 0 }
+		fortguard = { x = 0 y = 1 }
+	}
+
+	priority = 1
+}
+division_template = {
+	name = "US Army Regular Regiment"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+	}
+	support ={
+		engineer ={ x = 0 y = 0}
+		recon = {x=0 y=1}
+		artillery = {x=0 y=2}
+	}
+
+	priority = 1
+}
+division_template = {
+	name = "US Army Artillery Regiment"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		artillery_brigade = { x = 0 y = 3 }
+		artillery_brigade = { x = 0 y = 4 }
+	}
+	support ={
+		engineer ={ x = 0 y = 0}
+		recon = { x = 0 y = 1}
+		artillery = {x=0 y=2}
+}
+	priority = 1
+}
+division_template = {
+	name = "US Army Cavalry Regiment"
+
+	regiments = {
+		Cavalry = { x = 0 y = 0 }
+		Cavalry = { x = 0 y = 1 }
+		Cavalry = { x = 0 y = 2 }
+		Cavalry = { x = 0 y = 3 }
+		Cavalry = { x = 0 y = 4 }
+	}
+	support ={
+		engineer ={ x = 0 y = 0}
+		recon = { x = 0 y = 1}
+		artillery = {x=0 y=2}
+}
+	priority = 1
+}
+division_template = {
+	name = "Union volunteers"
+
+	regiments = {
+		militia = { x = 0 y = 0 }
+		militia = { x = 0 y = 1 }
+		militia = { x = 0 y = 2 }
+		militia = { x = 0 y = 3 }
+	}
+	priority = 1
+}
+
+division_template = {
+	name = "Union Cavalry volunteers"
+
+	regiments = {
+		Cavalry = { x = 0 y = 0 }
+		Cavalry = { x = 0 y = 1 }
+		Cavalry = { x = 0 y = 2 }
+		Cavalry = { x = 0 y = 3 }
+	}
+	support = {
+	artillery = {x=0 y=0}
+	}
+	priority = 1
+}
+division_template = {
+	name = "US Army Regular Regiment 1861"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+	}
+	support ={
+		engineer ={ x = 0 y = 0}
+		recon = {x=0 y=1}
+		artillery = {x=0 y=2}
+	}
+
+	priority = 1
+}
+division_template = {
+	name = "US Marine Corps Regiment"
+
+	regiments = {
+		marine = { x = 0 y = 0 }
+		marine = { x = 0 y = 1 }
+		marine = { x = 0 y = 2 }
+		marine = { x = 0 y = 3 }
+		marine = { x = 0 y = 4 }
+		marine = { x = 1 y = 0 }
+		marine = { x = 1 y = 1 }
+		marine = { x = 1 y = 2 }
+		marine = { x = 1 y = 3 }
+		marine = { x = 1 y = 4 }
+	}
+	support ={
+		engineer ={ x = 0 y = 0}
+		recon = {x=0 y=1}
+		artillery = {x=0 y=2}
+	}
+
+	priority = 1
+}
+division_template = {
+	name = "West Virginia Mountaineers"
+
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 0 y = 3 }
+		mountaineers = { x = 0 y = 4 }
+	}
+	support ={
+		engineer ={ x = 0 y = 0}
+		recon = {x=0 y=1}
+		artillery = {x=0 y=2}
+	}
+
+	priority = 1
+}
+division_template = {
+	name = "Local Militia"
+
+	regiments = {
+		militia = { x = 0 y = 0 }
+		militia = { x = 0 y = 1 }
+		militia = { x = 0 y = 2 }
+	}
+	priority = 1
+}
+units = {
+#Mountain Department
+division = {
+		name = "Union Volunteers(Blenker's Division,1st Brigade)"
+		location = 5920
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Blenker's Division,1st Brigade)"
+		location = 5920
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers(Blenker's Division,2nd Brigade)"
+		location = 5920
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Blenker's Division,2nd Brigade)"
+		location = 5920
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers(Blenker's Division,3rd Brigade)"
+		location = 5920
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Blenker's Division,3rd Brigade)"
+		location = 5920
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Blenker's Division,3rd Division Artillery)"
+		location = 5920
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.5
+	}
+	division = {
+		name = "Union Volunteers (Cluseret's Brigade,Fremont's Batteries)"
+		location = 7340
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.5
+	}
+	division = {
+		name = "Union Volunteers (Cluseret's Brigade)"
+		location = 7340
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Milroy's Brigade)"
+		location = 7340
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Schenck's Brigade)"
+		location = 7340
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	#Kanawha Division
+	division = {
+		name = "Union Volunteers (Kanawha Division 1st Brigade)"
+		location = 2910
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Kanawha Division 2nd Brigade)"
+		location = 2910
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Kanawha Division 3rd Brigade)"
+		location = 2910
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Kanawha Division 4th Brigade)"
+		location = 2910
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Kanawha Artillery)"
+		location = 2910
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.2
+	}
+	#Morgan's command
+	division = {
+		name = "Union Volunteers (25th Brigade)"
+		location = 5800
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (26th Brigade)"
+		location = 5800
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (27th Brigade)"
+		location = 5800
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (24th Brigade)"
+		location = 5800
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Kanawha Artillery)"
+		location = 5800
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	#5TH CORPS
+	division = {
+		name = "Union Volunteers (5th Corps 1st Division 1st Brigade)"
+		location = 3181
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (5th Corps 1st Division 1st Brigade)"
+		location = 3181
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (5th Corps 1st Division 2nd Brigade)"
+		location = 3181
+		division_template = "Union volunteers"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (5th Corps 1st Division 2nd Brigade)"
+		location = 3181
+		division_template = "Union volunteers"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (5th Corps 1st Division 3rd Brigade)"
+		location = 3181
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (5th Corps 1st Division 3rd Brigade)"
+		location = 3181
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (5th Corps 1st Division Artillery)"
+		location = 3181
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.3
+	}
+	division = {
+		name = "Union Volunteers (5th Corps 2nd Division 1st Brigade)"
+		location = 3181
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (5th Corps 2nd Division 1st Brigade)"
+		location = 3181
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (5th Corps 2nd Division 2nd Brigade)"
+		location = 3181
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (5th Corps 2nd Division 2nd Brigade)"
+		location = 3181
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (5th Corps 2nd Division 3rd Brigade)"
+		location = 4616
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (5th Corps 2nd Division 3rd Brigade)"
+		location = 4616
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (5th Corps 2nd Division 3rd Brigade)"
+		location = 4616
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.5
+	}
+	division = {
+		name = "Union Volunteers (5th Corps Cavalry Brigade)"
+		location = 4616
+		division_template = "US Army Cavalry Regiment"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (5th Corps Cavalry Brigade)"
+		location = 4616
+		division_template = "US Army Cavalry Regiment"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (5th Corps 2nd Division Artillery)"
+		location = 4616
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.3
+	}
+	#Middle Department
+	division = {
+		name = "Union Volunteers (Middle Department 1st Brigade)"
+		location = 7233
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "Union Volunteers (Middle Department 1st Brigade)"
+		location = 7233
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "Union Volunteers (Middle Department 2nd Brigade)"
+		location = 7233
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "Union Volunteers (Middle Department 2nd Brigade)"
+		location = 7233
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "Union Volunteers (Middle Department Cavalry Brigade)"
+		location = 7233
+		division_template = "US Army Cavalry Regiment"
+		start_experience_factor = 0.0
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Middle Department Railroad Brigade)"
+		location = 7233
+		division_template = "Union volunteers"
+		start_experience_factor = 0.0
+		start_equipment_factor = 0.8
+	}
+	#AOP,1ST Corps
+	division = {
+		name = "Union Volunteers (AOP.1st Corps 1st Division 1st Brigade)"
+		location = 4272
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (AOP.1st Corps 1st Division 1st Brigade)"
+		location = 4272
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (AOP.1st Corps 1st Division 2nd Brigade)"
+		location = 4272
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (AOP.1st Corps 1st Division 2nd Brigade)"
+		location = 4272
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (AOP.1st Corps 1st Division 3rd Brigade)"
+		location = 4272
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (AOP.1st Corps 1st Division 3rd Brigade)"
+		location = 4272
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+		division = {
+		name = "Union Volunteers (AOP.1st Corps 1st Division Artillery)"
+		location = 4272
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = {
+		name = "Union Volunteers (AOP.1st Corps 2nd Division 1st Brigade)"
+		location = 4272
+		division_template = "Union volunteers"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (AOP.1st Corps 2nd Division 1st Brigade)"
+		location = 4272
+		division_template = "Union volunteers"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (AOP.1st Corps 2nd Division 2nd Brigade)"
+		location = 4272
+		division_template = "Union volunteers"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (AOP.1st Corps 2nd Division 2nd Brigade)"
+		location = 4272
+		division_template = "Union volunteers"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (AOP.1st Corps 2nd Division 3rd Brigade)"
+		location = 4272
+		division_template = "Union volunteers"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (AOP.1st Corps 2nd Division 3rd Brigade)"
+		location = 4272
+		division_template = "Union volunteers"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (AOP.1st Corps 2nd Division Artillery)"
+		location = 4272
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = {
+		name = "Union Volunteers (AOP.1st Corps 3rd Division 1st Brigade)"
+		location = 4272
+		division_template = "Union volunteers"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (AOP.1st Corps 3rd Division 1st Brigade)"
+		location = 4272
+		division_template = "Union volunteers"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (AOP.1st Corps 3rd Division 2nd Brigade)"
+		location = 4272
+		division_template = "Union volunteers"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (AOP.1st Corps 3rd Division 2nd Brigade)"
+		location = 4272
+		division_template = "Union volunteers"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (AOP.1st Corps 3rd Division 3rd Brigade)"
+		location = 4272
+		division_template = "Union volunteers"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (AOP.1st Corps 3rd Division 3rd Brigade)"
+		location = 4272
+		division_template = "Union volunteers"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (AOP.1st Corps 3rd Division Artillery)"
+		location = 4272
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.4
+	}
+	#DISTRICT OF WASHINGTON
+	division = {
+		name = "Union Volunteers (AOP.DISTRICT OF WASHINGTON 1st Brigade)"
+		location = 7281
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (AOP.DISTRICT OF WASHINGTON 1st Brigade)"
+		location = 7281
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (AOP.DISTRICT OF WASHINGTON 2nd Brigade)"
+		location = 7281
+		division_template = "Union volunteers"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (AOP.DISTRICT OF WASHINGTON 2nd Brigade)"
+		location = 7281
+		division_template = "Union volunteers"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (AOP.DISTRICT OF WASHINGTON Indenpendent Batteries)"
+		location = 7281
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.2
+	}
+	division = {
+		name = "Union Volunteers (AOP.DISTRICT OF WASHINGTON Cavalry Brigade)"
+		location = 7281
+		division_template = "US Army Cavalry Regiment"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	#Coast Division
+	division = {
+		name = "Union Volunteers (Coast Division 1st Brigade)"
+		location = 272
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Coast Division 1st Brigade)"
+		location = 272
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+		division = {
+		name = "Union Volunteers (Coast Division 2nd Brigade)"
+		location = 272
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Coast Division 2nd Brigade)"
+		location = 272
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Coast Division 3rd Brigade)"
+		location = 272
+		division_template = "Union volunteers"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Coast Division 3rd Brigade)"
+		location = 272
+		division_template = "Union volunteers"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Coast Division Rocket Battalion)"
+		location = 272
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 0.4
+		start_equipment_factor = 0.2
+	}
+	#Army of Mississippi
+	division = {
+		name = "Union Volunteers (Army of Mississippi 1st Division 1st Brigade)"
+		location = 7744
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Mississippi 1st Division 2nd Brigade)"
+		location = 7744
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Mississippi 2nd Division 1st Brigade)"
+		location = 7744
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Mississippi 2nd Division 2nd Brigade)"
+		location = 7744
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Mississippi 3rd Division 1st Brigade)"
+		location = 7744
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Mississippi 3rd Division 2nd Brigade)"
+		location = 7744
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Mississippi 4th Division 1st Brigade)"
+		location = 7744
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Mississippi 4th Division 2nd Brigade)"
+		location = 7744
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Mississippi 5th Division 1st Brigade)"
+		location = 7744
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Mississippi 5th Division 2nd Brigade)"
+		location = 7744
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Mississippi Granger's Brigade)"
+		location = 7744
+		division_template = "US Army Cavalry Regiment"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Mississippi Elliott's Brigade)"
+		location = 7744
+		division_template = "US Army Cavalry Regiment"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Union Volunteers (Army of Mississippi Flotilla Brigade)"
+		location = 7744
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Mississippi Artillery Batteries)"
+		location = 7744
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	#Army of Ohio
+	division = {
+		name = "Union Volunteers (Army of Ohio 2nd Division 4th Brigade)"
+		location = 7830
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Ohio 2nd Division 4th Brigade)"
+		location = 7830
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Ohio 2nd Division 5th Brigade)"
+		location = 7830
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Ohio 2nd Division 5th Brigade)"
+		location = 7830
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Ohio 2nd Division 6th Brigade)"
+		location = 7830
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Ohio 2nd Division 6th Brigade)"
+		location = 7830
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Ohio 4th Division 10th Brigade)"
+		location = 7830
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Ohio 4th Division 19th Brigade)"
+		location = 7830
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Ohio 5th Division 11th Brigade)"
+		location = 7830
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Ohio 5th Division 11th Brigade)"
+		location = 7830
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Ohio 5th Division 14th Brigade)"
+		location = 7830
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Ohio 6th Division 20th Brigade)"
+		location = 7830
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Ohio 6th Division 21st Brigade)"
+		location = 7830
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Ohio 6th Division 21st Brigade)"
+		location = 7830
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Ohio Artillery Batteries)"
+		location = 7830
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.3
+	}
+	#Army of The Tennessee
+	division = {
+		name = "Union Volunteers (Army of Tennessee 1st Division 1st Brigade)"
+		location = 7847
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 1st Division 1st Brigade)"
+		location = 7847
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 1st Division 2nd Brigade)"
+		location = 7847
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 1st Division 3rd Brigade)"
+		location = 7847
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 1st Division Batteries)"
+		location = 7847
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 2nd Division 1st Brigade)"
+		location = 7847
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 2nd Division 2nd Brigade)"
+		location = 7847
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 2nd Division 2nd Brigade)"
+		location = 7847
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 2nd Division 3rd Brigade)"
+		location = 7847
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 2nd Division 3rd Brigade)"
+		location = 7847
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee Cavander's Artillery BN)"
+		location = 7847
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 3rd Division 1st Brigade)"
+		location = 4007
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 3rd Division 1st Brigade)"
+		location = 4007
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 3rd Division 2nd Brigade)"
+		location = 4007
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 3rd Division 2nd Brigade)"
+		location = 4007
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 3rd Division 3rd Brigade)"
+		location = 4007
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 3rd Division 3rd Brigade)"
+		location = 4007
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 3rd Division Artillery)"
+		location = 4007
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 4th Division 1st Brigade)"
+		location = 4007
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 4th Division 1st Brigade)"
+		location = 4007
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 4th Division 2nd Brigade)"
+		location = 4007
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 4th Division 2nd Brigade)"
+		location = 4007
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 4th Division 3rd Brigade)"
+		location = 4007
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 4th Division Artillery)"
+		location = 4007
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 5th Division 1st Brigade)"
+		location = 4007
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 5th Division 1st Brigade)"
+		location = 4007
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 5th Division 2nd Brigade)"
+		location = 4007
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 5th Division 3rd Brigade)"
+		location = 4007
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 5th Division 4th Brigade)"
+		location = 4007
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 5th Division 4th Brigade)"
+		location = 4007
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 5th Division Artillery)"
+		location = 4007
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 6th Division 1st Brigade)"
+		location = 4007
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 6th Division 1st Brigade)"
+		location = 4007
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 6th Division 2nd Brigade)"
+		location = 4007
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 6th Division 2nd Brigade)"
+		location = 4007
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 6th Division Reid's Brigade)"
+		location = 4007
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee 6th Division Artillery)"
+		location = 4007
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee Ingersoll's Brigade)"
+		location = 7847
+		division_template = "US Army Cavalry Regiment"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.2
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee Wood's Brigade)"
+		location = 7847
+		division_template = "Union volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Tennessee's Artillery Batteries)"
+		location = 7847
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.4
+	}
+	#Army of the Southwest
+	division = {
+		name = "Union Volunteers (Army of Southwest 1st Division 1st Brigade)"
+		location = 945
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Southwest 1st Division 2nd Brigade)"
+		location = 945
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Southwest 2nd Division 1st Brigade)"
+		location = 945
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Southwest 2nd Division 2nd Brigade)"
+		location = 945
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Southwest 3rd Division 1st Brigade)"
+		location = 945
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Southwest 3rd Division 2nd Brigade)"
+		location = 945
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Southwest 4th Division 1st Brigade)"
+		location = 945
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Southwest 4th Division 2nd Brigade)"
+		location = 945
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Southwest's Artillery Batteries)"
+		location = 945
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.6
+	}
+	#Army of the Potomac - Penninsula Campaign
+	division = {
+		name = "Union Volunteers (Army of Potomac 2nd Corps 1st Division 1st Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 2nd Corps 1st Division 1st Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 2nd Corps 1st Division Irish Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 2nd Corps 1st Division Irish Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 2nd Corps 1st Division 3rd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 2nd Corps 1st Division 3rd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 2nd Corps 2nd Division 1st Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 2nd Corps 2nd Division 1st Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 2nd Corps 2nd Division 2nd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 2nd Corps 2nd Division 2nd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 2nd Corps 2nd Division 3rd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 2nd Corps 2nd Division 3rd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 2nd Corps Artillery Batteries)"
+		location = 5300
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.4
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 2nd Corps Cavalry Brigade)"
+		location = 5300
+		division_template = "US Army Cavalry Regiment"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 3rd Corps 1st Division 1st Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 3rd Corps 1st Division 1st Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 3rd Corps 1st Division 2nd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 3rd Corps 1st Division 2nd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 3rd Corps 1st Division 3rd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 3rd Corps 1st Division 3rd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 3rd Corps 2nd Division 1st Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 3rd Corps 2nd Division 1st Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 3rd Corps 2nd Division 2nd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 3rd Corps 2nd Division 2nd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 3rd Corps 2nd Division 3rd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 3rd Corps 2nd Division 3rd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 3rd Corps 3rd Division 1st Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 3rd Corps 3rd Division 1st Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 3rd Corps 3rd Division 2nd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 3rd Corps 3rd Division 2nd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 3rd Corps 3rd Division 3rd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 3rd Corps 3rd Division 3rd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 3rd Corps Artillery Batteries)"
+		location = 5300
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 4th Corps 1st Division 1st Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 4th Corps 1st Division 1st Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 4th Corps 1st Division 2nd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 4th Corps 1st Division 2nd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 4th Corps 1st Division 3rd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 4th Corps 1st Division 3rd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 4th Corps 2nd Division 1st Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 4th Corps 2nd Division 1st Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 4th Corps 2nd Division 2nd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 4th Corps 2nd Division 2nd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 4th Corps 2nd Division 3rd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 4th Corps 2nd Division 3rd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 4th Corps 3rd Division 1st Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 4th Corps 3rd Division 1st Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 4th Corps 3rd Division 2nd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 4th Corps 3rd Division 2nd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 4th Corps 3rd Division 3rd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 4th Corps 3rd Division 3rd Brigade)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 4th Corps Artillery Batteries)"
+		location = 5300
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac 2nd Corps Cavalry Brigade)"
+		location = 5300
+		division_template = "US Army Cavalry Regiment"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "Union Volunteers (AOP.Cavalry 1st Brigade)"
+		location = 5300
+		division_template = "US Army Cavalry Regiment"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (AOP.Cavalry 2nd Brigade)"
+		location = 5300
+		division_template = "US Army Cavalry Regiment"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (AOP.Cavalry 2nd Brigade)"
+		location = 5300
+		division_template = "US Army Cavalry Regiment"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac General Hunt's Batteries)"
+		location = 5300
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac General Hunt's Batteries)"
+		location = 5300
+		division_template = "US Army Artillery Regiment"
+		start_experience_factor = 1
+		start_equipment_factor = 0.3
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac Infantry Reserve)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac Infantry Reserve)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of Potomac Infantry Reserve)"
+		location = 5300
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	#Department Of Virginia
+	division = {
+		name = "Union Volunteers (Mansfield's Brigade)"
+		location = 14955
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Mansfield's Brigade)"
+		location = 14955
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Weber's Brigade)"
+		location = 14955
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Weber's Brigade)"
+		location = 14955
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Fort Monroe Guard"
+		location = 14955
+		division_template = "Fort Guard"
+		start_experience_factor = 0.5
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Fort Pickens Guard"
+		location = 14956
+		division_template = "Fort Guard"
+		start_experience_factor = 0.5
+		start_equipment_factor = 1
+	}
+	#Far West
+	division = {
+		name = "Union Volunteers (Department of New Mexico)"
+		location = 1847
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Department of New Mexico)"
+		location = 1847
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Department of New Mexico)"
+		location = 7924
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Department of New Mexico)"
+		location = 7924
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	#Army of the Gulf
+	division = {
+		name = "Union Volunteers (Army of the Gulf 1st Brigade)"
+		location = 14971
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of the Gulf 1st Brigade)"
+		location = 14971
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of the Gulf 2nd Brigade)"
+		location = 14971
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers (Army of the Gulf 2nd Brigade)"
+		location = 14971
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Fort Massechusetts Guard"
+		location = 14971
+		division_template = "Fort Guard"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	#Guards
+	division = {
+		name = "Fort Stevens Guard"
+		location = 7270
+		division_template = "Fort Guard"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Washington Fort Guard"
+		location = 7281
+		division_template = "Fort Guard"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Port Royal Guard"
+		location = 2979
+		division_template = "Fort Guard"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "Union Volunteers"
+		location = 2979
+		division_template = "Union volunteers"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+}

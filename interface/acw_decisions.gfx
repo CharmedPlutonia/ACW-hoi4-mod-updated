@@ -1,0 +1,143 @@
+spriteTypes = {
+
+### categories
+
+	spriteType = {
+		name = "GFX_decision_category_us_election"
+		texturefile = "gfx/interface/decisions/decision_category_us_election.dds"
+	}
+	spriteType = {
+		name = "GFX_mtg_csa_congress"
+		texturefile = "gfx/interface/decisions/mtg_csa_congress.dds"
+	}
+	spriteType = {
+		name = "GFX_mtg_usa_congress"
+		texturefile = "gfx/interface/decisions/mtg_usa_congress.dds"
+	}
+		spriteType = {
+		name = "GFX_mtg_usa_democrats"
+		texturefile = "gfx/interface/decisions/democrats.dds"
+	}
+		spriteType = {
+		name = "GFX_mtg_usa_republican"
+		texturefile = "gfx/interface/decisions/republican.dds"
+	}
+	spriteType = {
+		name = "GFX_mtg_usa_cash_picture"
+		texturefile = "gfx/interface/decisions/cash_picture.dds"
+	}
+	spriteType = {
+		name = "GFX_mtg_usa_icon_stability"
+		texturefile = "gfx/interface/decisions/icon_stability.dds"
+	}
+	####border states####
+	spriteType = {
+		name = "GFX_Delaware_csa"
+		texturefile = "gfx/interface/decisions/Delaware_csa.dds"
+	}
+		spriteType = {
+		name = "GFX_Delaware_usa"
+		texturefile = "gfx/interface/decisions/Delaware_usa.dds"
+	}
+		spriteType = {
+		name = "GFX_Delaware_divied"
+		texturefile = "gfx/interface/decisions/Delaware_divied.dds"
+	}
+	spriteType = {
+		name = "GFX_Kentucky_csa"
+		texturefile = "gfx/interface/decisions/Kentucky_csa.dds"
+	}
+		spriteType = {
+		name = "GFX_Kentucky_usa"
+		texturefile = "gfx/interface/decisions/Kentucky_usa.dds"
+	}
+	spriteType = {
+		name = "GFX_Kentucky_divied"
+		texturefile = "gfx/interface/decisions/Kentucky_divied.dds"
+	}
+		spriteType = {
+		name = "GFX_Maryland_csa"
+		texturefile = "gfx/interface/decisions/Maryland_csa.dds"
+	}
+		spriteType = {
+		name = "GFX_Maryland_usa"
+		texturefile = "gfx/interface/decisions/Maryland_usa.dds"
+	}
+		spriteType = {
+		name = "GFX_Maryland_divied"
+		texturefile = "gfx/interface/decisions/Maryland_divied.dds"
+	}
+		spriteType = {
+		name = "GFX_Missouri_csa"
+		texturefile = "gfx/interface/decisions/Missouri_csa.dds"
+	}
+		spriteType = {
+		name = "GFX_Missouri_usa"
+		texturefile = "gfx/interface/decisions/Missouri_usa.dds"
+	}
+		spriteType = {
+		name = "GFX_Missouri_divied"
+		texturefile = "gfx/interface/decisions/Missouri_divied.dds"
+	}
+		spriteType = {
+		name = "GFX_WVA_csa"
+		texturefile = "gfx/interface/decisions/WVA_csa.dds"
+	}
+		spriteType = {
+		name = "GFX_WVA_usa"
+		texturefile = "gfx/interface/decisions/WVA_usa.dds"
+	}
+		spriteType = {
+		name = "GFX_WVA_divied"
+		texturefile = "gfx/interface/decisions/WVA_divied.dds"
+	}
+	#############FLAGS############
+	spriteType = {
+		name = "GFX_CSA_CSMC"
+		texturefile = "gfx/interface/decisions/MARINES.dds"
+	}
+	spriteType = {
+		name = "GFX_CSA_Confederate_flag"
+		texturefile = "gfx/interface/decisions/Confederate_Rebel_Flag.dds"
+	}
+	spriteType = {
+		name = "GFX_CSA_Stainlessbannerpainesville"
+		texturefile = "gfx/interface/decisions/Stainlessbannerpainesville.dds"
+	}
+	spriteType = {
+		name = "GFX_CSA_Fortfisherrecreation"
+		texturefile = "gfx/interface/decisions/Fortfisherrecreation.dds"
+	}
+	spriteType = {
+		name = "GFX_CSA_Naval_jack"
+		texturefile = "gfx/interface/decisions/Naval_jack_of_the_Confederate_States_.dds"
+	}
+	spriteType = {
+		name = "GFX_CSA_Army_of_the_Trans_Mississippi_Flag"
+		texturefile = "gfx/interface/decisions/800px-Army_of_the_Trans-Mississippi_Flag.dds"
+	}
+	spriteType = {
+		name = "GFX_CSA_Bonnie_Blue_flag"
+		texturefile = "gfx/interface/decisions/1280px-Bonnie_Blue_flag.dds"
+	}
+	spriteType = {
+		name = "GFX_CSA_FLAG_OF_ANV"
+		texturefile = "gfx/interface/decisions/1920px-Flag_of_the_Army_of_Northern_Virginia.dds"
+	}
+	spriteType = {
+		name = "GFX_CSA_flag_polks_corps"
+		texturefile = "gfx/interface/decisions/1920px-Polks_corps_flag.dds"
+	}
+	spriteType = {
+		name = "GFX_USA_FLAG_1863_1865"
+		texturefile = "gfx/interface/decisions/Flag_of_the_United_States_of_America_.dds"
+	}
+	spriteType = {
+		name = "GFX_USA_FORT_SUMTER_FLAG"
+		texturefile = "gfx/interface/decisions/1920px-Fort_Sumter_Flag.dds"
+	}
+	spriteType = {
+		name = "GFX_USA_36_STAR_WAGON"
+		texturefile = "gfx/interface/decisions/1920px-US_36_Star_Wagon_Wheel_Flag.dds"
+	}
+}

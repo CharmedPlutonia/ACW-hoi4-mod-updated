@@ -1,0 +1,82 @@
+
+# MAIN THEME
+music = {
+	name = "maintheme"
+	file = "hoi4mainthemeallies.ogg"
+	volume = 0.65
+}
+music = {
+	name = "lincoln_and_liberty"
+	file = "lincoln_and_liberty.ogg"
+	volume = 0.65
+}
+music = {
+	name = "VBS"
+	file = "VBS.ogg"
+	volume = 0.65
+}
+music = {
+	name = "Secession"
+	file = "Secession.ogg"
+	volume = 0.65
+}
+music = {
+	name = "father_abraham"
+	file = "father_abraham.ogg"
+	volume = 0.65
+}
+music = {
+	name = "Booth_Killed_Lincoln"
+	file = "Booth_Killed_Lincoln.ogg"
+	volume = 0.65
+}
+music = {
+	name = "hail_to_the_chief"
+	file = "hail_to_the_chief.ogg"
+	volume = 0.65
+}
+music = {
+	name = "With_Malice_Toward_None"
+	file = "With_Malice_Toward_None.ogg"
+	volume = 0.65
+}
+music = {
+	name = "BLUE_AND_GRAY"
+	file = "BLUE_AND_GRAY.ogg"
+	volume = 0.65
+}
+music = {
+	name = "dakota"
+	file = "dakota.ogg"
+	volume = 0.65
+}
+music = {
+	name = "hanging"
+	file = "hanging.ogg"
+	volume = 0.55
+}
+music = {
+	name = "battle_cry_of_freedom"
+	file = "battle_cry_of_freedom.ogg"
+	volume = 0.65
+}
+music = {
+	name = "dixie"
+	file = "dixie.ogg"
+	volume = 0.65
+}
+music = {
+	name = "god_save_the_south"
+	file = "god_save_the_south.ogg"
+	volume = 0.65
+}
+music = {
+	name = "bonnie_blue_flag"
+	file = "bonnie_blue_flag.ogg"
+	volume = 0.65
+}
+music = {
+	name = "dixie"
+	file = "dixie.ogg"
+	volume = 0.65
+}

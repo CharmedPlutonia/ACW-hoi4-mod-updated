@@ -1,0 +1,1451 @@
+###########################
+# Peace Events
+###########################
+
+add_namespace = pc
+
+#DEMOCRATS offer peace truce
+country_event = {
+ id = pc.1
+ title = pc.1.t
+ desc = pc.1.d
+ picture = GFX_report_event_remove_from_sumter
+ mean_time_to_happen = { days = 1 } 
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+	name = pc.1.a
+	ai_chance = { 
+	factor = 2 
+	modifier = {
+			factor = 2
+			CSA = {
+			surrender_progress > 0.33
+			}
+		}
+	modifier = {
+			factor = 5
+			NOT = {
+			USA = {
+			OR = {
+				has_idea = reserved_emancipation_proclamation
+				has_idea = 13th_a
+				}
+			}
+		}
+	}
+		modifier = {
+		factor = 5
+		casualties_k > 100
+		}
+		modifier = {
+		factor = 4
+		casualties_k > 200
+		}
+		modifier = {
+		factor = 3
+		casualties_k > 300
+		}
+		modifier = {
+		factor = 2
+		casualties_k > 400
+		}
+		modifier = {
+		factor = 1
+		casualties_k > 500
+		}
+	}
+			set_truce = {
+			target = USA
+			days = 150
+		}
+ }
+ option = {
+	name = pc.1.b
+	ai_chance = { 
+	factor = 2 
+	modifier = {
+			factor = 5
+			CSA = {
+			surrender_progress < 0.33
+			}
+		}
+	modifier = {
+			factor = 5
+			USA = {
+			OR = {
+				has_idea = reserved_emancipation_proclamation
+				has_idea = 13th_a
+				}
+			}
+		}
+		modifier = {
+		factor = 5
+		casualties_k < 100
+		}
+		modifier = {
+		factor = 4
+		casualties_k < 200
+		}
+		modifier = {
+		factor = 3
+		casualties_k < 300
+		}
+		modifier = {
+		factor = 2
+		casualties_k < 400
+		}
+		modifier = {
+		factor = 1
+		casualties_k < 500
+		}
+	}
+ }
+}
+#You said war will over before 1865！but it is 1866 now！
+country_event = {
+ id = pc.2
+ title = pc.2.t
+ desc = pc.2.d
+ picture = GFX_report_event_remove_from_sumter
+ mean_time_to_happen = { days = 1 } 
+	
+	fire_only_once = yes
+	
+	trigger = {
+	TAG = USA
+	OR = {
+	has_character = USA_abraham_lincoln
+	has_character = USA_andrew_johnson
+	}
+	date > 1865.12.31
+	has_country_flag = end_war_1865
+	has_war_with = CSA
+	}
+
+	option = {
+	name = pc.2.a
+	add_war_support = -0.33
+	add_popularity = {
+		ideology = fascism
+    popularity = 0.25
+	}
+	add_political_power = -200
+	add_ideas = party_split
+	USA_congress_large_opposition =  yes
+	USA_congress_small_opposition = yes
+	USA_congress_medium_opposition = yes
+	}
+}
+#CSA offer Peace,USA need agree
+country_event = {
+ id = pc.3
+ title = pc.3.t
+ desc = pc.3.d
+ picture = GFX_report_event_remove_from_sumter
+ mean_time_to_happen = { days = 1 } 
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+
+	option = {
+	name = pc.3.a
+	ai_chance = { 
+	factor = 2 
+	modifier = {
+			factor = 5
+			CSA = {
+			surrender_progress < 0.2
+			}
+		}
+	modifier = {
+			factor = 5
+			USA = {
+			NOT = {
+			OR = {
+				has_idea = reserved_emancipation_proclamation
+				has_idea = 13th_a
+				}
+				}
+			}
+		}
+		modifier = {
+		factor = 1
+		casualties_k < 100
+		}
+		modifier = {
+		factor = 2
+		casualties_k < 200
+		}
+		modifier = {
+		factor = 3
+		casualties_k < 300
+		}
+		modifier = {
+		factor = 4
+		casualties_k < 400
+		}
+		modifier = {
+		factor = 5
+		casualties_k < 500
+		}
+	}
+	custom_effect_tooltip = peace_talk
+	ROOT = {
+	set_truce = {
+    target = CSA
+    days = 120
+		}
+	}
+	add_war_support = -0.1
+	add_stability = 0.1
+	set_global_flag = war_peace_talk
+	USA_congress_medium_opposition = yes
+}
+	option = {
+	ai_chance = {
+	factor = 2
+	modifier = {
+			factor = 5
+			CSA = {
+			surrender_progress > 0.25
+			}
+		}
+		modifier = {
+			factor = 5
+			USA = {
+			OR = {
+				has_idea = reserved_emancipation_proclamation
+				has_idea = 13th_a
+				}
+			}
+		}
+		modifier = {
+		factor = 5
+		casualties_k < 100
+		}
+		modifier = {
+		factor = 4
+		casualties_k < 200
+		}
+		modifier = {
+		factor = 3
+		casualties_k < 300
+		}
+		modifier = {
+		factor = 2
+		casualties_k < 400
+		}
+		modifier = {
+		factor = 1
+		casualties_k < 500
+		}
+	}
+	name = pc.3.b
+	custom_effect_tooltip = the_war_will_continue
+	add_political_power = 200
+	add_war_support = 0.05
+	USA_congress_medium_opposition = yes
+	}
+}
+#Peace talk -1st round,truce or peace?
+country_event = {
+ id = pc.4
+ title = pc.4.t
+ desc = pc.4.d
+ picture = GFX_report_event_remove_from_sumter
+ mean_time_to_happen = { days = 1 } 
+	
+	fire_only_once = yes
+	
+	trigger = {
+	has_global_flag = war_peace_talk
+	has_war_with = USA
+	has_army_manpower = {
+	size > 80000
+	}
+	}
+	option = { #We want a real peace
+	name = pc.4.a
+	custom_effect_tooltip = start_a_real_peace_talk
+	add_political_power = 100
+	hidden_effect = {
+				country_event = {
+				id = pc.5
+				days = 7
+				random = 24
+				random_days = 1
+			}
+		}
+	}
+	option = { #We Just need a breath...
+	name = pc.4.b
+	custom_effect_tooltip = delaying_peace_talk
+	custom_effect_tooltip = ficition_war_go_on
+	set_country_flag = delaying_peace
+	add_political_power = 100
+	hidden_effect = {
+			country_event = {
+				id = pc.5
+				days = 25
+				random = 24
+				random_days = 7
+			}
+		}
+	}
+}
+#The Conference Location-
+country_event = {
+ id = pc.5
+ title = pc.5.t
+ desc = pc.5.d
+ picture = GFX_report_event_remove_from_sumter
+ mean_time_to_happen = { days = 1 } 
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	
+	option = { #Richmond
+	name = pc.5.a
+	ai_chance = { factor = 10 }
+	custom_effect_tooltip = Richmond
+	add_political_power = 200
+	hidden_effect = {
+	set_country_flag = Richmond_conference
+				country_event = {
+				id = pc.6
+				days = 7
+				random = 24
+				random_days = 1
+			}
+		}
+	}
+	option = { #Washington
+	ai_chance = { factor = 10 }
+	name = pc.5.b
+		custom_effect_tooltip = Washington
+		add_political_power = 150
+	hidden_effect = {
+	set_country_flag = washington_conference
+			country_event = {
+				id = pc.6
+				days = 7
+				random = 24
+				random_days = 1
+			}
+		}
+	}
+	option = { #New york
+	name = pc.5.c
+		custom_effect_tooltip = NYC
+		add_political_power = 100
+	hidden_effect = {
+	set_country_flag = new_york_conference
+			country_event = {
+				id = pc.6
+				days = 7
+				random = 24
+				random_days = 1
+			}
+		}
+	}
+	option = { #Boston
+	name = pc.5.e
+		custom_effect_tooltip = BOS
+		add_political_power = 50
+	hidden_effect = {
+	set_country_flag = boston_conference
+			country_event = {
+				id = pc.6
+				days = 7
+				random = 24
+				random_days = 1
+			}
+		}
+	}
+}
+#First round of talk- Border state?
+country_event = {
+ id = pc.6
+ title = pc.6.t
+ desc = pc.6.d
+ picture = GFX_report_event_remove_from_sumter
+ mean_time_to_happen = { days = 1 } 
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+	name = pc.6.a #Request All Border state
+	ai_chance = { factor = 1000 } 
+	if = {
+	limit = {
+	has_country_flag = Richmond_conference
+	}
+	random_list = {
+	70 = {
+		add_political_power = 200
+		set_country_flag = UNION_ACCEPT_ALL_BORDER_STATE
+		country_event = {
+				id = pc.7
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	}
+	30 = {	
+		USA = {
+		add_opinion_modifier = {
+		target = CSA
+		modifier = condemn_aggression
+		}
+		}
+		add_political_power = -100
+		set_country_flag = UNION_Decline
+		country_event = {
+				id = pc.7
+				days = 5
+				random = 24
+				random_days = 1
+			}
+			}
+		}
+	}
+	if = {
+	limit = {
+	has_country_flag = washington_conference
+	}
+	random_list = {
+	50 = {
+	add_political_power = 100
+		set_country_flag = UNION_ACCEPT_ALL_BORDER_STATE
+		country_event = {
+				id = pc.7
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	}
+	50 = {	
+		USA = {
+		add_opinion_modifier = {
+		target = CSA
+		modifier = condemn_aggression
+		}
+		}
+		add_political_power = -100
+			set_country_flag = UNION_Decline
+		country_event = {
+				id = pc.7
+				days = 5
+				random = 24
+				random_days = 1
+			}
+				}
+			}
+		}
+	if = {
+	limit = {
+	has_country_flag = new_york_conference
+	}
+	random_list = {
+	70 = {
+	add_political_power = 100
+		set_country_flag = UNION_ACCEPT_ALL_BORDER_STATE
+		country_event = {
+				id = pc.7
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	}
+	30 = {	
+		USA = {
+		add_opinion_modifier = {
+		target = CSA
+		modifier = condemn_aggression
+		}
+		}
+		add_political_power = -100
+		set_country_flag = UNION_Decline
+		country_event = {
+				id = pc.7
+				days = 5
+				random = 24
+				random_days = 1
+			}
+				}
+			}
+		}
+	if = {
+	limit = {
+	has_country_flag = boston_conference
+	}
+	random_list = {
+	80 = {
+	add_political_power = 100
+	set_country_flag = UNION_ACCEPT_ALL_BORDER_STATE
+		country_event = {
+				id = pc.7
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	}
+	20 = {	
+		USA = {
+		add_opinion_modifier = {
+		target = CSA
+		modifier = condemn_aggression
+		}
+		}
+		add_political_power = -100
+		set_country_flag = UNION_Decline
+		country_event = {
+				id = pc.7
+				days = 5
+				random = 24
+				random_days = 1
+			}
+				}
+			}
+		}
+	}
+	option = {
+	name = pc.6.b #Only Kentucky,Missouri,WVA
+	if = {
+	limit = {
+	has_country_flag = Richmond_conference
+	}
+	random_list = {
+	50 = {
+	add_political_power = 100
+		set_country_flag = UNION_ACCEPT_KMW
+		country_event = {
+				id = pc.7
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	}
+	50 = {	
+			USA = {
+		add_opinion_modifier = {
+		target = CSA
+		modifier = condemn_aggression
+		}
+		}
+		add_political_power = -100
+		set_country_flag = UNION_Decline
+		country_event = {
+				id = pc.7
+				days = 5
+				random = 24
+				random_days = 1
+			}
+				}
+			}
+		}
+		if = {
+	limit = {
+	has_country_flag = washington_conference
+	}
+	random_list = {
+	70 = {
+		add_political_power = 100
+		set_country_flag = UNION_ACCEPT_KMW
+		country_event = {
+				id = pc.7
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	}
+	30 = {	
+			
+				USA = {
+		add_opinion_modifier = {
+		target = CSA
+		modifier = condemn_aggression
+		}
+		}
+		add_political_power = -100
+		set_country_flag = UNION_Decline
+		country_event = {
+				id = pc.7
+				days = 5
+				random = 24
+				random_days = 1
+			}
+				}
+			}
+		}
+	if = {
+	limit = {
+	has_country_flag = new_york_conference
+	}
+	random_list = {
+	80 = {
+	add_political_power = 100
+	set_country_flag = UNION_ACCEPT_KMW
+		country_event = {
+				id = pc.7
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	}
+	20 = {	
+		USA = {
+		add_opinion_modifier = {
+		target = CSA
+		modifier = condemn_aggression
+		}
+		}
+		add_political_power = -100
+		set_country_flag = UNION_Decline
+		country_event = {
+				id = pc.7
+				days = 5
+				random = 24
+				random_days = 1
+			}
+				}
+			}
+		}
+		if = {
+	limit = {
+	has_country_flag = boston_conference
+	}
+	random_list = {
+	90 = {
+		add_political_power = 100
+		set_country_flag = UNION_ACCEPT_KMW
+		country_event = {
+				id = pc.7
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	}
+	10 = {	
+			USA = {
+		add_opinion_modifier = {
+		target = CSA
+		modifier = condemn_aggression
+		}
+		}
+		add_political_power = -100
+		set_country_flag = UNION_Decline
+		country_event = {
+				id = pc.7
+				days = 5
+				random = 24
+				random_days = 1
+			}
+				}
+			}
+		}
+	}
+	option = {
+	name = pc.6.c #Leave it alone
+	add_political_power = 200
+	hidden_effect = {
+	 USA = {
+	 add_opinion_modifier = {
+	 target = CSA 
+	modifier = large_increase
+				}
+			}
+		country_event = {
+				id = pc.7
+				days = 5
+				random = 24
+				random_days = 1
+			}
+		}
+	}
+}
+#Slavery issue discuss
+country_event = {
+ id = pc.7
+ title = pc.7.t
+ desc = pc.7.d
+ picture = GFX_report_event_remove_from_sumter
+ mean_time_to_happen = { days = 1 } 
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+	name = pc.7.a #insist our tradition and legacy
+	ai_chance = { factor = 10000 }
+	if = {
+	limit = {
+	has_country_flag = Richmond_conference
+	}
+	random_list = {
+	80 = {
+		add_political_power = 100
+		set_country_flag = Union_accept_slavery
+		country_event = {
+				id = pc.8
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	}
+	20 = {	
+		USA = {
+		add_opinion_modifier = {
+		target = CSA
+		modifier = protest_action_light
+		}
+		}
+		add_political_power = -50
+		set_country_flag = Union_decline_slavery
+		country_event = {
+				id = pc.8
+				days = 5
+				random = 24
+				random_days = 1
+			}
+			}
+		}
+	}
+	if = {
+	limit = {
+	has_country_flag = washington_conference
+	}
+	random_list = {
+	60 = {
+	add_political_power = 100
+		set_country_flag = Union_accept_slavery
+		country_event = {
+				id = pc.8
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	}
+	40 = {	
+		USA = {
+		add_opinion_modifier = {
+		target = CSA
+		modifier = protest_action_light
+		}
+		}
+		add_political_power = -50
+		set_country_flag = Union_decline_slavery
+		country_event = {
+				id = pc.8
+				days = 5
+				random = 24
+				random_days = 1
+			}
+				}
+			}
+		}
+	if = {
+	limit = {
+	has_country_flag = new_york_conference
+	}
+	random_list = {
+	50 = {
+	add_political_power = 100
+		set_country_flag = Union_accept_slavery
+		country_event = {
+				id = pc.8
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	}
+	50 = {	
+		USA = {
+		add_opinion_modifier = {
+		target = CSA
+		modifier = protest_action_light
+		}
+		}
+		add_political_power = -100
+		set_country_flag = Union_decline_slavery
+		country_event = {
+				id = pc.8
+				days = 5
+				random = 24
+				random_days = 1
+			}
+				}
+			}
+		}
+	if = {
+	limit = {
+	has_country_flag = boston_conference
+	}
+	random_list = {
+	30 = {
+	add_political_power = 100
+	set_country_flag = Union_accept_slavery
+		country_event = {
+				id = pc.8
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	}
+	70 = {	
+		USA = {
+		add_opinion_modifier = {
+		target = CSA
+		modifier = protest_action_strong
+		}
+		}
+		add_political_power = -100
+		set_country_flag = Union_decline_slavery
+		country_event = {
+				id = pc.8
+				days = 5
+				random = 24
+				random_days = 1
+			}
+				}
+			}
+		}
+	}
+	option = {
+	name = pc.7.b #Yankees will help us restore economy and slavery will be as a exchange
+	if = {
+	limit = {
+	has_country_flag = Richmond_conference
+	}
+	random_list = {
+	50 = {
+	add_political_power = 100
+		set_country_flag = UNION_ACCEPT_INDUSTRY
+		country_event = {
+				id = pc.8
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	}
+	50 = {	
+			USA = {
+		add_opinion_modifier = {
+		target = CSA
+		modifier = small_decrease
+		}
+		}
+		add_political_power = -100
+		set_country_flag = UNION_Decline_INDUSTRY
+		country_event = {
+				id = pc.8
+				days = 5
+				random = 24
+				random_days = 1
+			}
+				}
+			}
+		}
+		if = {
+	limit = {
+	has_country_flag = washington_conference
+	}
+	random_list = {
+	65 = {
+		add_political_power = 100
+		set_country_flag = UNION_ACCEPT_INDUSTRY
+		country_event = {
+				id = pc.8
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	}
+	35 = {	
+			
+				USA = {
+		add_opinion_modifier = {
+		target = CSA
+		modifier = small_decrease
+		}
+		}
+		add_political_power = -100
+		set_country_flag = UNION_Decline_INDUSTRY
+		country_event = {
+				id = pc.8
+				days = 5
+				random = 24
+				random_days = 1
+			}
+				}
+			}
+		}
+	if = {
+	limit = {
+	has_country_flag = new_york_conference
+	}
+	random_list = {
+	85 = {
+	add_political_power = 100
+	set_country_flag = UNION_ACCEPT_INDUSTRY
+		country_event = {
+				id = pc.8
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	}
+	15 = {	
+		USA = {
+		add_opinion_modifier = {
+		target = CSA
+		modifier = small_decrease
+		}
+		}
+		add_political_power = -100
+		set_country_flag = UNION_Decline_INDUSTRY
+		country_event = {
+				id = pc.8
+				days = 5
+				random = 24
+				random_days = 1
+			}
+				}
+			}
+		}
+		if = {
+	limit = {
+	has_country_flag = boston_conference
+	}
+	random_list = {
+	75 = {
+		add_political_power = 100
+		set_country_flag = UNION_ACCEPT_INDUSTRY
+		country_event = {
+				id = pc.8
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	}
+	25 = {	
+			USA = {
+		add_opinion_modifier = {
+		target = CSA
+		modifier = small_decrease
+		}
+		}
+		add_political_power = -100
+		set_country_flag = UNION_Decline_INDUSTRY
+		country_event = {
+				id = pc.8
+				days = 5
+				random = 24
+				random_days = 1
+			}
+				}
+			}
+		}
+	}
+}
+#War Receptions of Confedrate states
+country_event = {
+ id = pc.8
+ title = pc.8.t
+ desc = pc.8.d
+ picture = GFX_report_event_remove_from_sumter
+ mean_time_to_happen = { days = 1 } 
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+	name = pc.8.a #pay us all our loses
+	ai_chance = { factor = 10000 }
+	if = {
+	limit = {
+	has_country_flag = Richmond_conference
+	}
+	random_list = {
+	40 = {
+		add_political_power = 100
+		set_country_flag = peace_talk_over
+		set_country_flag = Union_ACCEPT_WAR_RECEPTION
+		country_event = {
+				id = pc.9
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	}
+	60 = {	
+		USA = {
+		add_opinion_modifier = {
+		target = CSA
+		modifier = protest_action_light
+		}
+		}
+		add_political_power = -50
+		set_country_flag = peace_talk_over
+			set_country_flag = Union_decline_WAR_RECEPTION
+		country_event = {
+				id = pc.9
+				days = 5
+				random = 24
+				random_days = 1
+			}
+			}
+		}
+	}
+	if = {
+	limit = {
+	has_country_flag = washington_conference
+	}
+	random_list = {
+	60 = {
+	add_political_power = 100
+	set_country_flag = peace_talk_over
+			set_country_flag = Union_ACCEPT_WAR_RECEPTION
+		country_event = {
+				id = pc.9
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	}
+	40 = {	
+		USA = {
+		add_opinion_modifier = {
+		target = CSA
+		modifier = protest_action_light
+		}
+		}
+		add_political_power = -50
+		set_country_flag = peace_talk_over
+			set_country_flag = Union_decline_WAR_RECEPTION
+		country_event = {
+				id = pc.9
+				days = 5
+				random = 24
+				random_days = 1
+			}
+				}
+			}
+		}
+	if = {
+	limit = {
+	has_country_flag = new_york_conference
+	}
+	random_list = {
+	70 = {
+	add_political_power = 100
+	set_country_flag = peace_talk_over
+			set_country_flag = Union_ACCEPT_WAR_RECEPTION
+		country_event = {
+				id = pc.9
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	}
+	30 = {	
+		USA = {
+		add_opinion_modifier = {
+		target = CSA
+		modifier = protest_action_light
+		}
+		}
+		add_political_power = -100
+		set_country_flag = peace_talk_over
+			set_country_flag = Union_decline_WAR_RECEPTION
+		country_event = {
+				id = pc.9
+				days = 5
+				random = 24
+				random_days = 1
+			}
+				}
+			}
+		}
+	if = {
+	limit = {
+	has_country_flag = boston_conference
+	}
+	random_list = {
+	50 = {
+	add_political_power = 100
+	set_country_flag = peace_talk_over
+		set_country_flag = Union_ACCEPT_WAR_RECEPTION
+		country_event = {
+				id = pc.9
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	}
+	50 = {	
+		USA = {
+		add_opinion_modifier = {
+		target = CSA
+		modifier = protest_action_strong
+		}
+		}
+		add_political_power = -100
+		set_country_flag = peace_talk_over
+		set_country_flag = Union_decline_WAR_RECEPTION
+		country_event = {
+				id = pc.9
+				days = 5
+				random = 24
+				random_days = 1
+			}
+				}
+			}
+		}
+	}
+	option = {
+	name = pc.8.b #we just need our people to get reception
+	if = {
+	limit = {
+	has_country_flag = Richmond_conference
+	}
+	random_list = {
+	70 = {
+	add_political_power = 100
+	set_country_flag = peace_talk_over
+		set_country_flag = Union_ACCEPT_RECIPTION_FOR_PEOPLE
+		country_event = {
+				id = pc.9
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	}
+	30 = {	
+			USA = {
+		add_opinion_modifier = {
+		target = CSA
+		modifier = small_decrease
+		}
+		}
+		add_political_power = -100
+		set_country_flag = peace_talk_over
+		set_country_flag = UNION_Decline_RECIPTION_FOR_PEOPLE
+		country_event = {
+				id = pc.9
+				days = 5
+				random = 24
+				random_days = 1
+			}
+				}
+			}
+		}
+		if = {
+	limit = {
+	has_country_flag = washington_conference
+	}
+	random_list = {
+	80 = {
+		add_political_power = 100
+		set_country_flag = peace_talk_over
+		set_country_flag = Union_ACCEPT_RECIPTION_FOR_PEOPLE
+		country_event = {
+				id = pc.9
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	}
+	20 = {	
+			
+				USA = {
+		add_opinion_modifier = {
+		target = CSA
+		modifier = small_decrease
+		}
+		}
+		set_country_flag = peace_talk_over
+		add_political_power = -100
+		set_country_flag = UNION_Decline_RECIPTION_FOR_PEOPLE
+		country_event = {
+				id = pc.9
+				days = 5
+				random = 24
+				random_days = 1
+			}
+				}
+			}
+		}
+	if = {
+	limit = {
+	has_country_flag = new_york_conference
+	}
+	random_list = {
+	90 = {
+	add_political_power = 100
+	set_country_flag = Union_ACCEPT_RECIPTION_FOR_PEOPLE
+	set_country_flag = peace_talk_over
+		country_event = {
+				id = pc.9
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	}
+	10 = {	
+		USA = {
+		add_opinion_modifier = {
+		target = CSA
+		modifier = small_decrease
+		}
+		}
+		add_political_power = -100
+		set_country_flag = peace_talk_over
+		set_country_flag = UNION_Decline_RECIPTION_FOR_PEOPLE
+		country_event = {
+				id = pc.9
+				days = 5
+				random = 24
+				random_days = 1
+			}
+				}
+			}
+		}
+		if = {
+	limit = {
+	has_country_flag = boston_conference
+	}
+	random_list = {
+	75 = {
+		add_political_power = 100
+		set_country_flag = Union_ACCEPT_RECIPTION_FOR_PEOPLE
+		set_country_flag = peace_talk_over
+		country_event = {
+				id = pc.9
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	}
+	25 = {	
+	set_country_flag = peace_talk_over
+			USA = {
+		add_opinion_modifier = {
+		target = CSA
+		modifier = small_decrease
+		}
+		}
+		add_political_power = -100
+		set_country_flag = UNION_Decline_RECIPTION_FOR_PEOPLE
+		country_event = {
+				id = pc.9
+				days = 5
+				random = 24
+				random_days = 1
+			}
+				}
+			}
+		}
+	}
+	option = {
+	name = pc.8.c #Leave it alone
+	add_political_power = 200
+	country_event = {
+				id = pc.9
+				days = 5
+				random = 24
+				random_days = 1
+			}
+	hidden_effect = {
+	set_country_flag = peace_talk_over
+	 USA = {
+	 add_opinion_modifier = {
+	 target = CSA 
+	modifier = took_stand_for_us
+				}
+			}
+		}
+	}
+}
+#Peace talk-out come
+country_event = {
+ id = pc.9
+ title = pc.9.t
+ desc = pc.9.d
+ picture = GFX_report_event_remove_from_sumter
+ mean_time_to_happen = { days = 1 } 
+	
+	fire_only_once = yes
+	
+	trigger = {
+		has_global_flag = war_peace_talk
+		has_country_flag = peace_talk_over
+		has_war = no
+		controls_state = 64
+		owns_state = 64
+	}
+	
+	option = {
+	name = pc.9.a #pay us all our loses
+	ai_chance = { factor = 10000 }
+	if = {
+	limit = {
+		has_country_flag = UNION_ACCEPT_ALL_BORDER_STATE
+			NOT = {
+		has_country_flag = delaying_peace
+		}
+			}
+			custom_effect_tooltip = BORDER_STATES_CSA
+			CSA = {
+			transfer_state = 88
+			transfer_state = 44
+			transfer_state = 47
+			transfer_state = 69
+			transfer_state = 60
+			transfer_state = 67
+			transfer_state = 81
+			transfer_state = 58
+			}
+		}
+	if = {
+	limit = {
+		has_country_flag = UNION_ACCEPT_KMW
+		NOT = {
+		has_country_flag = delaying_peace
+		}
+		}
+			custom_effect_tooltip = BORDER_STATES_CSA_2
+			CSA = {
+			transfer_state = 69
+			transfer_state = 60
+			transfer_state = 67
+			}
+		}
+	if = {
+	limit = {
+		has_country_flag = UNION_Decline
+		NOT = {
+		has_country_flag = delaying_peace
+		}
+		}
+		custom_effect_tooltip = BORDER_STATES_Decilne
+		}
+	if = {
+	limit = {
+		has_country_flag = Union_accept_slavery
+		NOT = {
+		has_country_flag = delaying_peace
+		}
+		}
+		custom_effect_tooltip = Union_accept_slavery_1
+		add_political_power = 400
+		add_popularity  = {
+			ideology = democratic
+			popularity = 0.15
+			}
+		}
+		if = {
+	limit = {
+		has_country_flag = Union_decline_slavery
+		NOT = {
+		has_country_flag = delaying_peace
+		}
+		}
+		custom_effect_tooltip = Union_decline_slavery_1
+		add_political_power = -200
+		add_popularity  = {
+			ideology = democratic
+			popularity = -0.1
+			}
+			add_popularity  = {
+			ideology = communism
+			popularity = 0.1
+			}
+		}
+		if = {
+		limit = {
+		has_country_flag = UNION_ACCEPT_INDUSTRY
+		NOT = {
+		has_country_flag = delaying_peace
+		}
+		}
+		custom_effect_tooltip = UNION_ACCEPT_INDUSTRY_1
+		add_political_power = 200
+		add_offsite_building = { type = industrial_complex level = 5 }
+		add_offsite_building = { type = arms_factory level = 1 }
+		add_ideas = USA_interest
+		}
+		if = {
+		limit = {
+		has_country_flag = UNION_Decline_INDUSTRY
+		NOT = {
+		has_country_flag = delaying_peace
+		}
+		}
+		custom_effect_tooltip = UNION_Decline_INDUSTRY_1
+		add_political_power = -50
+		}
+		if = {
+		limit = {
+		has_country_flag = Union_ACCEPT_WAR_RECEPTION
+		NOT = {
+		has_country_flag = delaying_peace
+		}
+		}
+		custom_effect_tooltip = Union_ACCEPT_WAR_RECEPTION_1
+		add_political_power = 100
+		add_ideas = USA_reciption_1
+		}
+		if = {
+		limit = {
+		has_country_flag = Union_ACCEPT_RECIPTION_FOR_PEOPLE
+		NOT = {
+		has_country_flag = delaying_peace
+		}
+		}
+		custom_effect_tooltip = Union_ACCEPT_RECIPTION_FOR_PEOPLE_1
+		add_political_power = 50
+		add_ideas = USA_reciption_2
+		}
+		if = {
+		limit = {
+		has_country_flag = UNION_Decline_RECIPTION_FOR_PEOPLE
+		NOT = {
+		has_country_flag = delaying_peace
+		}
+		}
+		custom_effect_tooltip = UNION_Decline_RECIPTION_FOR_PEOPLE_1
+		add_political_power = -50
+		}
+		if = {
+		limit = {
+		has_country_flag = Union_decline_WAR_RECEPTION
+		NOT = {
+		has_country_flag = delaying_peace
+		}
+		}
+		custom_effect_tooltip = Union_decline_WAR_RECEPTION_1
+		add_political_power = -50
+		}
+		if = {
+		limit = {
+		has_country_flag = delaying_peace
+		}
+			custom_effect_tooltip = truce_is_fiction
+			declare_war_on = {
+			target = USA
+			type = civil_war
+			}
+		}
+	}
+}

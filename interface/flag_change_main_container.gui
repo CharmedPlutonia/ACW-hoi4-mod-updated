@@ -1,0 +1,111 @@
+guiTypes = {
+
+containerWindowType = {
+		name = "flag_change_main_container_window"
+		orientation = center
+		size = { width = 1108 height = 720 }
+		show_position = { x=555 y=80 }
+		position = { x = -400   y= -300   }  
+		moveable = yes	
+		clipping = no
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		animation_time = 300
+		
+		background = {
+			name = "Background"	
+			quadTextureSprite = "GFX_browser_bg"
+		}
+		instantTextboxType = {
+			name = "FLAGS" 
+			position = { x = 52 y = 16 }
+			font = "hoi_36header"
+			text = "Flags of the Game"		
+			maxWidth = 440
+			maxHeight = 30
+			format = left 
+			alwaystransparent = yes
+		}
+		buttonType =
+		{
+			name = "flag_change_main_container_exit_btn"
+			quadTextureSprite = "GFX_closebutton"
+			position = { x = -52 y = 16 }
+			Orientation = UPPER_RIGHT
+			clicksound = click_close
+			shortcut = "ESCAPE"
+		}
+		buttonType = {
+			name ="CSA_CSMC"
+			spriteType = "GFX_CSA_CSMC"
+			position = { x = 100	 y = 100 }
+			pdx_tooltip = "CSMC_FLAG"
+		}
+		buttonType = {
+			name ="CSA_Confederate_flag"
+			spriteType = "GFX_CSA_Confederate_flag"
+			position = { x = 400	 y = 100 }
+			pdx_tooltip = "Confederate_FLAG"
+		}
+		buttonType = {
+			name ="CSA_Stainlessbannerpainesville"
+			spriteType = "GFX_CSA_Stainlessbannerpainesville"
+			position = { x = 700	 y = 100 }
+			pdx_tooltip = "CSA_Stainlessbannerpainesville_Desc"
+		}
+		buttonType = {
+			name ="CSA_Bonnie_Blue_flag"
+			spriteType = "GFX_CSA_Bonnie_Blue_flag"
+			position = { x = 100	 y = 300 }
+			pdx_tooltip = "BONNIE_FLAG"
+		}
+		buttonType = {
+			name ="CSA_FLAG_OF_ANV"
+			spriteType = "GFX_CSA_FLAG_OF_ANV"
+			position = { x = 400	 y = 300 }
+			pdx_tooltip = "CSA_FLAG_OF_ANV_desc"
+		}
+		buttonType = {
+			name ="CSA_Army_of_the_Trans_Mississippi_Flag"
+			spriteType = "GFX_CSA_Army_of_the_Trans_Mississippi_Flag"
+			position = { x = 700	 y = 300 }
+			pdx_tooltip = "CSA_Army_of_the_Trans_Mississippi_Flag_Desc"
+		}
+		buttonType = {
+			name ="CSA_Naval_jack"
+			spriteType = "GFX_CSA_Naval_jack"
+			position = { x = 100	 y = 500 }
+			pdx_tooltip = "CSA_Naval_jack_desc"
+		}
+		buttonType = {
+			name ="CSA_flag_polks_corps"
+			spriteType = "GFX_CSA_flag_polks_corps"
+			position = { x = 400	 y = 500 }
+			pdx_tooltip = "CSA_flag_polks_corps_desc"
+		}
+		buttonType = {
+			name ="CSA_Fortfisherrecreation"
+			spriteType = "GFX_CSA_Fortfisherrecreation"
+			position = { x = 700	 y = 500 }
+			pdx_tooltip = "CSA_Fortfisherrecreation_desc"
+		}
+			buttonType = {
+			name ="USA_FORT_SUMTER_FLAG"
+			spriteType = "GFX_USA_FORT_SUMTER_FLAG"
+			position = { x = 100	 y = 100 }
+			pdx_tooltip = "USA_FORT_SUMTER_FLAG_desc"
+		}
+		buttonType = {
+			name ="USA_36_STAR_WAGON"
+			spriteType = "GFX_USA_36_STAR_WAGON"
+			position = { x = 100	 y = 300 }
+			pdx_tooltip = "USA_36_STAR_WAGON_desc"
+		}
+		buttonType = {
+			name ="USA_FLAG_1863_1865"
+			spriteType = "GFX_USA_FLAG_1863_1865"
+			position = { x = 100	 y = 500 }
+			pdx_tooltip = "USA_FLAG_1863_1865_desc"
+		}
+	}
+}

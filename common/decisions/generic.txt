@@ -1,0 +1,726 @@
+game_tutorial_and_question = {
+
+	close_tutorial = {
+	
+		visible = { 
+			NOT = {
+			has_country_flag = tutorial_close
+			}
+		}
+		
+		available = {
+			NOT = {
+			has_country_flag = tutorial_close
+			}
+		}
+		
+		days_remove = 1
+		cost = 0
+		
+		fire_only_once = yes
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_stability < 0.3
+				factor = 1
+			}
+		}
+		complete_effect = {
+			set_country_flag = tutorial_close
+		}
+	}
+	question = {
+	visible = { 
+			NOT = {
+			has_country_flag = tutorial_close
+			}
+		}
+		
+		available = {
+			NOT = {
+			has_country_flag = tutorial_close
+			}
+		}
+		
+		days_remove = 1
+		cost = 0
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_stability < 0.3
+				factor = 1
+			}
+		}
+		complete_effect = {
+			country_event = {
+				id = tutorial.1
+				days = 0
+				random = 1
+				random_days = 0
+				}
+		}
+	}
+}
+##Feel free to change you flag
+flag_decisions = {
+		open_flag_change= {
+	
+		visible = { 
+			NOT = {
+			has_global_flag = close_flag
+			}
+		}
+		
+		available = {
+			NOT = {
+			has_global_flag = close_flag
+			}
+		}
+		
+		days_remove = 1
+		cost = 0
+		days_re_enable = 0
+		
+		ai_will_do = {
+			factor = 0
+		}
+		complete_effect = {
+			set_global_flag = flag_open
+		}
+	}
+	disable_flag = {
+	
+		visible = { 
+			NOT = {
+			has_global_flag = close_flag
+			}
+		}
+		
+		available = {
+			NOT = {
+			has_global_flag = close_flag
+			}
+		}
+		
+		days_remove = 1
+		cost = 0
+		days_re_enable = 0
+		
+		ai_will_do = {
+			factor = 0
+		}
+		complete_effect = {
+			set_globaL_flag = close_flag
+		}
+	}
+}
+##RENAME##
+rename_decisions = {
+
+fort_sumter_rename = {
+		visible = { 
+		OR = {
+			TAG = CSA
+			TAG = USA
+		}
+		OR = {
+		NOT = {
+		has_country_flag = sumter_csa_renamed
+		has_country_flag = sumter_usa_renamed
+		}
+		}
+		controls_state = 82
+		date > 1861.4.15
+		has_war_with = CSA has_war_with = USA 
+	}
+		
+		available = {
+		OR = {
+			TAG = CSA
+			TAG = USA
+		}
+			controls_state = 82
+		OR = {
+		NOT = {
+		has_country_flag = sumter_csa_renamed
+		has_country_flag = sumter_usa_renamed
+		}
+	}
+	date > 1861.4.15
+}
+		
+		days_remove = 5
+		cost = 0
+		
+		ai_will_do = {
+			factor = 10
+		}
+		complete_effect = {
+			add_political_power = 65
+			if = {
+			limit = {
+			TAG = CSA
+			}
+			set_country_flag = sumter_csa_renamed
+			clr_country_flag = sumter_usa_renamed
+			set_province_name = {
+			id = 14954
+			name = csa_sumter
+			}
+			}
+			if = {
+			limit = {
+			TAG = USA
+			}
+			set_country_flag = sumter_usa_renamed
+			clr_country_flag = sumter_csa_renamed
+			set_province_name = {
+			id = 14954
+			name = usa_sumter
+			}
+			}			
+		}
+	}
+	fort_wagner_rename = {
+		visible = { 
+		OR = {
+			TAG = CSA
+			TAG = USA
+		}
+		OR = {
+		NOT = {
+		has_country_flag = wagner_csa_renamed
+		has_country_flag = wagner_usa_renamed
+		}
+		}
+		controls_state = 86
+		date > 1861.4.15
+		has_war_with = CSA has_war_with = USA 
+	}
+		
+	available = {
+		OR = {
+			TAG = CSA
+			TAG = USA
+		}
+		controls_state = 86
+		OR = {
+		NOT = {
+		has_country_flag = wagner_csa_renamed
+		has_country_flag = wagner_usa_renamed
+		}
+	}
+	date > 1861.4.15
+}
+		
+		days_remove = 5
+		cost = 0
+		
+		ai_will_do = {
+			factor = 10
+		}
+		complete_effect = {
+			add_political_power = 65
+			if = {
+			limit = {
+			TAG = CSA
+			}
+			set_country_flag = wagner_csa_renamed
+			clr_country_flag = wagner_usa_renamed
+			set_province_name = {
+			id = 14958
+			name = csa_wagner
+			}
+			}
+			if = {
+			limit = {
+			TAG = USA
+			}
+			set_country_flag = wagner_usa_renamed
+			clr_country_flag = wagner_csa_renamed
+			set_province_name = {
+			id = 14958
+			name = usa_wagner
+			}
+			}			
+		}
+	}
+		fort_fisher_rename = {
+		visible = { 
+		OR = {
+			TAG = CSA
+			TAG = USA
+		}
+		OR = {
+		NOT = {
+		has_country_flag = fisher_csa_renamed
+		has_country_flag = fisher_usa_renamed
+		}
+		}
+		controls_state = 85
+		date > 1861.4.15
+		has_war_with = CSA 
+		has_war_with = USA 
+	}
+		
+	available = {
+		OR = {
+			TAG = CSA
+			TAG = USA
+		}
+		controls_state = 85
+		OR = {
+		NOT = {
+		has_country_flag = fisher_csa_renamed
+		has_country_flag = fisher_usa_renamed
+		}
+	}
+	date > 1861.4.15
+}
+		
+		days_remove = 5
+		cost = 0
+		
+		ai_will_do = {
+			factor = 10
+		}
+		complete_effect = {
+			add_political_power = 65
+			if = {
+			limit = {
+			TAG = CSA
+			}
+			set_country_flag = fisher_csa_renamed
+			clr_country_flag = fisher_usa_renamed
+			set_province_name = {
+			id = 14957
+			name = csa_fisher
+			}
+			}
+			if = {
+			limit = {
+			TAG = USA
+			}
+			set_country_flag = fisher_usa_renamed
+			clr_country_flag = fisher_csa_renamed
+			set_province_name = {
+			id = 14957
+			name = usa_fisher
+			}
+			}			
+		}
+	}
+		fort_pickens_rename = {
+		visible = { 
+		OR = {
+			TAG = CSA
+			TAG = USA
+		}
+		OR = {
+		NOT = {
+		has_country_flag = pickens_csa_renamed
+		has_country_flag = pickens_usa_renamed
+		}
+		}
+		controls_state = 84
+		date > 1861.4.15
+		has_war_with = CSA has_war_with = USA 
+	}
+		
+	available = {
+		OR = {
+			TAG = CSA
+			TAG = USA
+		}
+		controls_state = 84
+		OR = {
+		NOT = {
+		has_country_flag = pickens_csa_renamed
+		has_country_flag = pickens_usa_renamed
+		}
+	}
+	date > 1861.4.15
+}
+		
+		days_remove = 5
+		cost = 0
+		
+		ai_will_do = {
+			factor = 10
+		}
+		complete_effect = {
+			add_political_power = 65
+			if = {
+			limit = {
+			TAG = CSA
+			}
+			set_country_flag = pickens_csa_renamed
+			clr_country_flag = pickens_usa_renamed
+			set_province_name = {
+			id = 14956
+			name = csa_pickens
+			}
+			}
+			if = {
+			limit = {
+			TAG = USA
+			}
+			set_country_flag = pickens_usa_renamed
+			clr_country_flag = pickens_csa_renamed
+			set_province_name = {
+			id = 14956
+			name = usa_pickens
+			}
+			}			
+		}
+	}
+	fort_monroe_rename = {
+		visible = { 
+		OR = {
+			TAG = CSA
+			TAG = USA
+		}
+		OR = {
+		NOT = {
+		has_country_flag = monroe_csa_renamed
+		has_country_flag = monroe_usa_renamed
+		}
+		}
+		controls_state = 83
+		date > 1861.4.15
+		OR = {
+		has_war_with = CSA 
+		has_war_with = USA 
+		}
+	}
+		
+	available = {
+		OR = {
+			TAG = CSA
+			TAG = USA
+		}
+		controls_state = 83
+		OR = {
+		NOT = {
+		has_country_flag = monroe_csa_renamed
+		has_country_flag = monroe_usa_renamed
+		}
+	}
+	date > 1861.4.15
+}
+		
+		days_remove = 5
+		cost = 0
+		
+		ai_will_do = {
+			factor = 10
+		}
+		complete_effect = {
+			add_political_power = 65
+			if = {
+			limit = {
+			TAG = CSA
+			}
+			set_country_flag = monroe_csa_renamed
+			clr_country_flag = monroe_usa_renamed
+			set_province_name = {
+			id = 14955
+			name = csa_monroe
+			}
+			}
+			if = {
+			limit = {
+			TAG = USA
+			}
+			set_country_flag = monroe_usa_renamed
+			clr_country_flag = monroe_csa_renamed
+			set_province_name = {
+			id = 14955
+			name = usa_monroe
+			}
+			}			
+		}
+	}
+}
+
+civil_war_in_indians_decisions = {
+	support_csa = {
+	
+		visible = { 
+			TAG = CSA
+			country_exists = OKL
+			has_war_with = USA
+		}
+		
+		available = {
+			TAG = CSA
+			country_exists = OKL
+			OKL = {
+			has_war_with = INT
+			}
+			has_war_with = USA
+		}
+		
+		days_remove = 90
+		days_re_enable = 10
+		cost = 0
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_stability < 0.3
+				factor = 1
+			}
+		}
+		remove_effect = {
+		OKL = {
+				add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1500
+				producer = CSA
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -1500
+				producer = CSA
+				}
+		}
+	}
+	support_usa = {
+	
+		visible = { 
+			TAG = USA
+			country_exists = INT
+			has_war_with = CSA
+		}
+		
+		available = {
+			TAG = USA
+			country_exists = INT
+			INT = {
+			has_war_with = OKL
+			}
+			has_war_with = CSA
+		}
+		
+		days_remove = 90
+		days_re_enable = 10
+		cost = 0
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_stability < 0.3
+				factor = 1
+			}
+		}
+		remove_effect = {
+		INT = {
+				add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1500
+				producer = USA
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -1500
+				producer = USA
+				}
+		}
+	}
+	direct_involvement_in_indian_territory = {
+	
+		visible = { 
+		OR = {
+			TAG = USA
+			TAG = CSA
+		}
+		OR = {
+			country_exists = OKL
+			country_exists = INT
+		}
+		OR = { 
+			has_war_with = CSA
+			has_war_with = USA
+		} 
+		}
+		
+		available = {
+		OR = {
+			TAG = USA
+			TAG = CSA
+		}
+		OR = {
+			country_exists = OKL
+			country_exists = INT
+		}
+		OR = { 
+			has_war_with = CSA
+			has_war_with = USA
+		} 
+		date > 1862.6.1
+		OR = {
+		OKL = {
+		surrender_progress > 0.70
+		}
+		INT = {
+		surrender_progress > 0.70
+			}
+		OR = {
+		NOT = {
+		country_exists = INT
+		}
+		NOT = {
+		country_exists = OKL
+		}
+	}
+		}
+	}
+		
+		cost = 80
+		
+		fire_only_once = yes
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				has_stability < 0.3
+				factor = 1
+			}
+				modifier = {
+				has_stability < 0.5
+				factor = 5
+			}
+		}
+		complete_effect = {
+		if = {
+			limit = {
+					TAG = USA
+				}	
+				INT = {
+				declare_war_on = {
+				target = CSA
+				type = annex_everything
+				}
+				}	
+				USA = {
+				declare_war_on = {
+				target = OKL
+				type = annex_everything
+				}
+				}	
+				INT = {
+				give_military_access = USA
+				}
+			}
+			if = {
+			limit = {
+					TAG = CSA
+				}	
+				OKL = {
+				declare_war_on = {
+				target = USA
+				type = annex_everything
+				}
+				}	
+				CSA = {
+				declare_war_on = {
+				target = INT
+				type = annex_everything
+				}
+				}	
+				OKL = {
+				give_military_access = CSA
+				}
+			}
+		}
+	}
+	annex_of_indian_territory = {
+		visible = { 
+		OR = {
+			TAG = USA
+			TAG = CSA
+		}
+		OR = {
+			country_exists = OKL
+			country_exists = INT
+		}
+		OR = { 
+			has_war_with = CSA
+			has_war_with = USA
+		} 
+		}
+		
+		available = {
+		OR = {
+			TAG = USA
+			TAG = CSA
+		}
+		OR = {
+			country_exists = OKL
+			country_exists = INT
+		}
+		OR = { 
+			has_war_with = CSA
+			has_war_with = USA
+			NOT = {
+			has_war = yes
+			}
+		} 
+			date > 1862.1.1
+			OR = {
+			INT = {
+			has_full_control_of_state = 87
+			has_full_control_of_state = 61
+			}
+			OKL = {
+			has_full_control_of_state = 87
+			has_full_control_of_state = 61
+			}
+			}
+		}
+			ai_will_do = {
+			factor = 1
+			modifier = {
+				has_stability < 0.3
+				factor = 1
+			}
+				modifier = {
+				has_stability < 0.5
+				factor = 5
+			}
+			modifier = {
+				has_war = no 
+				factor = 100
+			}
+		}
+		complete_effect = {
+		if = {
+			limit = {
+					TAG = USA
+				}	
+				annex_country = {
+				target = INT
+				transfer_troops = yes
+			}
+			add_state_core = 87
+			add_state_core = 61
+			}
+			if = {
+			limit = {
+					TAG = CSA
+				}	
+					annex_country = {
+				target = OKL
+				transfer_troops = yes
+					}
+					add_state_core = 87
+			add_state_core = 61
+				}	
+			}
+		}
+	}
